@@ -20,10 +20,9 @@ If you are new to neural networks, this ["Dummy's Guide"](https://x.com/hooeem/s
 
 ## Quick start
 
-**Requirements:** A single NVIDIA GPU (tested on H100), Python 3.10+, [uv](https://docs.astral.sh/uv/).
+**Requirements:** Python 3.10+, [uv](https://docs.astral.sh/uv/). Works on Apple Silicon (MPS), CPU, and NVIDIA GPU.
 
 ```bash
-
 # 1. Install uv project manager (if you don't already have it)
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
@@ -38,6 +37,13 @@ uv run train.py
 ```
 
 If the above commands all work ok, your setup is working and you can go into autonomous research mode.
+
+**NVIDIA CUDA users:** `uv sync` pulls a CPU-only PyTorch by default. To get the CUDA-enabled build, install PyTorch separately from the official index before running `uv sync`:
+
+```bash
+uv pip install torch --index-url https://download.pytorch.org/whl/cu128
+uv sync --no-build-isolation
+```
 
 ## Running the agent
 
@@ -66,7 +72,15 @@ pyproject.toml  — dependencies
 
 ## Platform support
 
-This code currently requires that you have a single NVIDIA GPU. In principle it is quite possible to support CPU, MPS and other platforms but this would also bloat the code. I'm not 100% sure that I want to take this on personally right now. People can reference (or have their agents reference) the full/parent nanochat repository that has wider platform support and shows the various solutions (e.g. a Flash Attention 3 kernels fallback implementation, generic device support, autodetection, etc.), feel free to create forks or discussions for other platforms and I'm happy to link to them here in the README in some new notable forks section or etc.
+This repo supports three compute backends, selected automatically at runtime:
+
+| Backend | Hardware | Notes |
+|---------|----------|-------|
+| **CUDA** | NVIDIA GPU | Full `torch.compile` + fused optimizers. Install CUDA PyTorch separately (see Quick start). |
+| **MPS** | Apple Silicon (M1/M2/M3/M4) | Native Metal acceleration. `torch.compile` disabled for stability. |
+| **CPU** | Any machine | Slowest; useful for smoke-testing and very small models. |
+
+FlashAttention-3 is no longer required. All platforms share a single **PyTorch SDPA** attention path with sliding-window causal masking.
 
 Seeing as there seems to be a lot of interest in tinkering with autoresearch on much smaller compute platforms than an H100, a few extra words. If you're going to try running autoresearch on smaller computers (Macbooks etc.), I'd recommend one of the forks below. On top of this, here are some recommendations for how to tune the defaults for much smaller models for aspiring forks:
 

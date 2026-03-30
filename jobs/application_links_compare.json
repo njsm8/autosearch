@@ -1,0 +1,1260 @@
+{
+  "generated_at": "2026-03-30T06:43:20.448234+00:00",
+  "per_company": [
+    {
+      "company": "AI71",
+      "rule_based_count": 4,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://careers.astratech.ae/jobs/6873008-senior-ai-engineer-llm-engineer",
+        "https://careers.paradox.ai/llm-engineer/job/29044229?location=emea",
+        "https://www.myjobmag.com/job/applied-ai-llm-engineer-digital-health-solutions-resolve-to-save-lives"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "AIRobot Association",
+      "rule_based_count": 3,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://jobs.biospace.com/job/3034119/research-scientist-ai-ml-foundational-models/",
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-machine-learning-at-novateur-research-solutions-4385603661"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Adept",
+      "rule_based_count": 0,
+      "qwen_count": 0,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Alber Blanc",
+      "rule_based_count": 4,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Alexsei",
+      "rule_based_count": 4,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Anthropic",
+      "rule_based_count": 22,
+      "qwen_count": 2,
+      "only_in_rule_based": [
+        "https://app.welcometothejungle.com/jobs/j69fS5VG/company",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist",
+        "https://jaabz.com/jobs/189461-research-engineer-frontier-red-team-autonomy?visa=1",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://meetfrank.com/jobs/tetonai/ai-research-scientist",
+        "https://newgrad.in/apply-now/ai-research-scientist-hiring-at-aryaxai-fresher-jobs-2025/",
+        "https://openquant.co/job/ai-research-scientist-jump-trading/2448",
+        "https://simplify.jobs/p/4492398c-4da8-4b93-b8c7-742cf15d3970/AI-Research-Scientist",
+        "https://simplify.jobs/p/7b08afd4-351c-41c0-972b-56b1c5b1be7b/AI-Research-Scientist",
+        "https://startup.jobs/ai-research-intern-tanium-7550558",
+        "https://startup.jobs/research-scientist-ai-for-sustainability-deepmind-5653778",
+        "https://swooped.co/job-postings/research-scientist-test-time-compute-remote-naptha-ai-27920",
+        "https://swooped.co/job-postings/sr-lead-ai-research-scientist-ai-foundations-lisbon-upwork-8446c",
+        "https://visasponsor.jobs/api/jobs/190d8d65541b436e86558c35c0793510/Research-Scientist-(AI-and-Scientific-System-Infrastructure)",
+        "https://www.aijobs.com/jobs/130390419-research-scientist-ai-interactome"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Applied Intuition",
+      "rule_based_count": 12,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038",
+        "https://careers.deloitte.ca/job/Toronto,-ON-AI-Research-Engineer-ON-M5C-3G7/1319229600/",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training",
+        "https://wellfound.com/jobs/3132644-research-scientist-new-grad",
+        "https://wellfound.com/jobs/3235820-research-scientist",
+        "https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research",
+        "https://wellfound.com/jobs/3349873-applied-machine-learning-scientist",
+        "https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist",
+        "https://wellfound.com/jobs/4025851-frontend-software-engineer",
+        "https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644",
+        "https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "AryaX AI",
+      "rule_based_count": 4,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Astra Tech",
+      "rule_based_count": 4,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://careers.paradox.ai/llm-engineer/job/29044229?location=emea",
+        "https://tooploox.teamtailor.com/jobs/4087943-nlp-llm-engineer",
+        "https://www.myjobmag.com/job/applied-ai-llm-engineer-digital-health-solutions-resolve-to-save-lives"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Ataraxis AI",
+      "rule_based_count": 5,
+      "qwen_count": 5,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Avenio AI",
+      "rule_based_count": 3,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://jaabz.com/jobs/188586-llm-engineer",
+        "https://www.remoterocketship.com/company/justadd-ai/jobs/chatbot-llm-engineer-worldwide-remote/"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Axle Mobility",
+      "rule_based_count": 5,
+      "qwen_count": 5,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Bamboohr",
+      "rule_based_count": 4,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Bards AI",
+      "rule_based_count": 3,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://startup.jobs/senior-machine-learning-engineer-ai-platform-smartlyio-job-board-7396340",
+        "https://www.aijobs.com/jobs/401212992-machine-learning-engineer",
+        "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-venmo-4221533961"
+      ],
+      "only_in_qwen": [
+        "https://justjoin.it/job-offer/bards-ai-machine-learning-engineer-wroclaw-ai"
+      ],
+      "same_set": false
+    },
+    {
+      "company": "BeBee",
+      "rule_based_count": 5,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://careers.deloitte.ca/job/Toronto,-ON-AI-Research-Engineer-ON-M5C-3G7/1319229600/",
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning",
+        "https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644",
+        "https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "BitTalent",
+      "rule_based_count": 2,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://jaabz.com/jobs/187430-software-engineer-aiml",
+        "https://wellfound.com/jobs/4002525-ai-ml-engineer"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Briink",
+      "rule_based_count": 4,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://careers.grovevc.com/companies/opmed-ai-2-a45091ec-b972-4741-9486-9580106baf11/jobs/53921611-llm-engineer",
+        "https://startup.jobs/machine-learningllm-engineer-connectly-3261751",
+        "https://www.eu-startups.com/job/senior-llm-engineer-2/"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "C3 AI",
+      "rule_based_count": 5,
+      "qwen_count": 5,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "CFDX",
+      "rule_based_count": 4,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Canva",
+      "rule_based_count": 13,
+      "qwen_count": 2,
+      "only_in_rule_based": [
+        "https://datasciencejobs.com/jobs/machine-learning-researcher-belvedere-trading-llc-united-states-2/",
+        "https://jobgether.com/offer/69b57f2924d79271ee076d10-ai-engineer-new-grad-2025-2026---poe-remote",
+        "https://jobs.apple.com/en-us/details/200649482/research-scientist-ai-evaluation-science",
+        "https://www.adzuna.co.uk/jobs/leicester/biology",
+        "https://www.diversifying.io/jobs/453554493-research-scientist-ai-agent-contractor-at-huawei",
+        "https://www.fecareers.co.uk/employer/penguin-recruitment/4227",
+        "https://www.fecareers.co.uk/job/jNgKmnM5/energy-research-scientist-ai-trainer",
+        "https://www.jobsearchplace.co.uk/jobs/research-scientist-biology--ai-trainer-3029161562",
+        "https://www.linkedin.com/jobs/view/ai-ml-engineer-remote-at-yo-it-consulting-4391252217",
+        "https://www.remoterocketship.com/us/company/wand-ai/jobs/senior-machine-learning-engineer-united-states-remote/",
+        "https://www.walturn.com/careers/research-scientist-ai-sf"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Character.ai",
+      "rule_based_count": 9,
+      "qwen_count": 9,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "ChipStack",
+      "rule_based_count": 3,
+      "qwen_count": 3,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Cimulate",
+      "rule_based_count": 5,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038",
+        "https://careers.deloitte.ca/job/Toronto,-ON-AI-Research-Engineer-ON-M5C-3G7/1319229600/",
+        "https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644",
+        "https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Climatebase",
+      "rule_based_count": 2,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Cohere",
+      "rule_based_count": 0,
+      "qwen_count": 0,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Connectly",
+      "rule_based_count": 4,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://careers.grovevc.com/companies/opmed-ai-2-a45091ec-b972-4741-9486-9580106baf11/jobs/53921611-llm-engineer",
+        "https://jobs.foundever.com/job/Remote-LLM-Engineer-REMOTE-Any/1304526800/",
+        "https://www.eu-startups.com/job/senior-llm-engineer-2/"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Conviva",
+      "rule_based_count": 3,
+      "qwen_count": 3,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Corning",
+      "rule_based_count": 2,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://www.iitjobs.com/job/ml-engineer-bengaluru-ka-india-ml-engineer-174228"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Deep Genomics",
+      "rule_based_count": 0,
+      "qwen_count": 0,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "DeepMind",
+      "rule_based_count": 16,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038",
+        "https://careers.deloitte.ca/job/Toronto,-ON-AI-Research-Engineer-ON-M5C-3G7/1319229600/",
+        "https://hirify.me/jobs/364737-research-scientist-ai",
+        "https://jobs.biospace.com/job/3034119/research-scientist-ai-ml-foundational-models/",
+        "https://startup.jobs/research-scientist-ai-for-sustainability-deepmind-5653778",
+        "https://swooped.co/job-postings/sr-lead-ai-research-scientist-ai-foundations-lisbon-upwork-8446c",
+        "https://visasponsor.jobs/api/jobs/190d8d65541b436e86558c35c0793510/Research-Scientist-(AI-and-Scientific-System-Infrastructure)",
+        "https://www.aijobs.com/jobs/130390419-research-scientist-ai-interactome",
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-interactome-at-genbio-ai-4183973110",
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-machine-learning-at-novateur-research-solutions-4385603661",
+        "https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644",
+        "https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933",
+        "https://www.recruit.net/job/research-scientist-ai-interactome-jobs/CB060C55869696F7",
+        "https://www.tealhq.com/job/research-scientist-ai-models-science-intern-2025_636d8d5f-7081-4852-b938-6825bd27523b",
+        "https://www.tokyodev.com/companies/ai-robot-association/jobs/research-scientist-robotics"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Dimando Digital",
+      "rule_based_count": 4,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://careers.astratech.ae/jobs/6873008-senior-ai-engineer-llm-engineer",
+        "https://careers.paradox.ai/llm-engineer/job/29044229?location=emea",
+        "https://tooploox.teamtailor.com/jobs/4087943-nlp-llm-engineer",
+        "https://www.myjobmag.com/job/applied-ai-llm-engineer-digital-health-solutions-resolve-to-save-lives"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Docugami",
+      "rule_based_count": 2,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Dukaan",
+      "rule_based_count": 3,
+      "qwen_count": 3,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Easy Healthcare Corporation",
+      "rule_based_count": 2,
+      "qwen_count": 2,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Edison Scientific",
+      "rule_based_count": 11,
+      "qwen_count": 9,
+      "only_in_rule_based": [
+        "https://wellfound.com/jobs/3132644-research-scientist-new-grad",
+        "https://wellfound.com/jobs/4025851-frontend-software-engineer"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Elicit",
+      "rule_based_count": 0,
+      "qwen_count": 0,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Entangle Labs",
+      "rule_based_count": 2,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://jobs.cybertecz.in/accenture-careers-2026-hiring-llm-full-stack-engineer-apply-now"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "FIT:MATCH.ai",
+      "rule_based_count": 4,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "FUTO",
+      "rule_based_count": 0,
+      "qwen_count": 0,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Fern",
+      "rule_based_count": 5,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://www.ycombinator.com/jobs/location/india",
+        "https://www.ycombinator.com/jobs/location/philadelphia",
+        "https://www.ycombinator.com/jobs/role/finance/san-francisco-bay-area",
+        "https://www.ycombinator.com/jobs/role/operations/new-york",
+        "https://www.ycombinator.com/jobs/role/product-manager/new-york"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Fieldguide",
+      "rule_based_count": 12,
+      "qwen_count": 11,
+      "only_in_rule_based": [
+        "https://wellfound.com/jobs/3545231-product-designer"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Foundever",
+      "rule_based_count": 4,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://careers.grovevc.com/companies/opmed-ai-2-a45091ec-b972-4741-9486-9580106baf11/jobs/53921611-llm-engineer",
+        "https://startup.jobs/machine-learningllm-engineer-connectly-3261751",
+        "https://www.eu-startups.com/job/senior-llm-engineer-2/"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "FurtherAI",
+      "rule_based_count": 5,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://www.ycombinator.com/jobs/location/india",
+        "https://www.ycombinator.com/jobs/location/philadelphia",
+        "https://www.ycombinator.com/jobs/role/finance/san-francisco-bay-area",
+        "https://www.ycombinator.com/jobs/role/operations/new-york",
+        "https://www.ycombinator.com/jobs/role/product-manager/new-york"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "GE Aerospace Research",
+      "rule_based_count": 5,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038",
+        "https://careers.deloitte.ca/job/Toronto,-ON-AI-Research-Engineer-ON-M5C-3G7/1319229600/",
+        "https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644",
+        "https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Gather",
+      "rule_based_count": 7,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562",
+        "https://www.remocate.app/jobs/ml-engineer-4",
+        "https://www.remoterocketship.com/company/latentview/jobs/ai-ml-engineer-united-states-remote",
+        "https://www.ycombinator.com/companies/gather-2/jobs/a45XtHa-founding-ml-engineer-ai"
+      ],
+      "only_in_qwen": [
+        "https://dynamitejobs.com/company/gather/remote-job/founding-ml-engineer-ai"
+      ],
+      "same_set": false
+    },
+    {
+      "company": "Gatik AI",
+      "rule_based_count": 4,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "GenAI",
+      "rule_based_count": 1,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://www.jobleads.com/in/job/machine-learning-engineer-ii-genai-hiring-at-uber-fresher-jobs-2025--bengaluru--e9489730bb4dad1316b43a306c519d64c"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "GenBio AI",
+      "rule_based_count": 3,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://startup.jobs/research-scientist-ai-for-sustainability-deepmind-5653778",
+        "https://www.recruit.net/job/research-scientist-ai-interactome-jobs/CB060C55869696F7"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "GenBioAI",
+      "rule_based_count": 3,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-machine-learning-at-novateur-research-solutions-4385603661",
+        "https://www.tokyodev.com/companies/ai-robot-association/jobs/research-scientist-robotics"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Gyrus.AI",
+      "rule_based_count": 5,
+      "qwen_count": 5,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Hexo",
+      "rule_based_count": 5,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://wellfound.com/jobs/3075250-software-engineer-machine-learning",
+        "https://wellfound.com/jobs/3151084-lead-ml-engineer",
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3704600-ml-engineer-biological-analysis-simulation"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Huawei",
+      "rule_based_count": 5,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://jobs.apple.com/en-us/details/200649482/research-scientist-ai-evaluation-science",
+        "https://www.jobsearchplace.co.uk/jobs/research-scientist-biology--ai-trainer-3029161562",
+        "https://www.moaijobs.com/job/senior-research-scientist-multimodal-agents-canva-4818",
+        "https://www.moaijobs.com/job/senior-research-scientist-multimodal-agents-canva-8986"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Hugging Face",
+      "rule_based_count": 3,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://startup.jobs/senior-machine-learning-engineer-ai-platform-smartlyio-job-board-7396340",
+        "https://www.aijobs.com/jobs/401212992-machine-learning-engineer",
+        "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-venmo-4221533961"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Hum.ai",
+      "rule_based_count": 2,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Inflection AI",
+      "rule_based_count": 0,
+      "qwen_count": 0,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "InstaDeep",
+      "rule_based_count": 3,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://www.lockheedmartinjobs.com/job/highlands-ranch/ai-ml-research-engineer-level-2-5/694/93225007376",
+        "https://www.nasa.gov/careers/"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "JUST ADD AI GmbH",
+      "rule_based_count": 3,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://jaabz.com/jobs/188586-llm-engineer",
+        "https://www.linkedin.com/jobs/view/ai-llm-engineer-equity-only-at-avenio-ai-4390983304"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Keeling Labs",
+      "rule_based_count": 0,
+      "qwen_count": 0,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Kitware",
+      "rule_based_count": 5,
+      "qwen_count": 5,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "L2 Labs",
+      "rule_based_count": 13,
+      "qwen_count": 10,
+      "only_in_rule_based": [
+        "https://wellfound.com/jobs/3292772-business-development-representative-bdr-agentic-ai",
+        "https://wellfound.com/jobs/3545231-product-designer",
+        "https://wellfound.com/jobs/4025851-frontend-software-engineer"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "LatentView Analytics",
+      "rule_based_count": 4,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Lendbuzz",
+      "rule_based_count": 5,
+      "qwen_count": 5,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Lockheed Martin",
+      "rule_based_count": 4,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://jobs.utsouthwestern.edu/job/23168872/postdoctoral-researcher-data-science-and-ai-core-for-population-research-xie-lab-dallas-tx/",
+        "https://www.linkedin.com/jobs/view/staff-ai-research-scientist-applied-ai-google-cloud-at-google-4390741498",
+        "https://www.nasa.gov/careers/"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Mistral AI",
+      "rule_based_count": 2,
+      "qwen_count": 2,
+      "only_in_rule_based": [
+        "https://aijobbingscout.com/jobs/foundation-ai-research-scientist-e2528c86",
+        "https://www.builtinnyc.com/job/ai-research-scientist-sr-associate/6786436"
+      ],
+      "only_in_qwen": [
+        "https://www.thehomebase.ai/ai-jobs/job-category/ai-solutions-architect",
+        "https://www.thehomebase.ai/job-categories/research-scientist"
+      ],
+      "same_set": false
+    },
+    {
+      "company": "MoaiJobs",
+      "rule_based_count": 5,
+      "qwen_count": 2,
+      "only_in_rule_based": [
+        "https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038",
+        "https://careers.deloitte.ca/job/Toronto,-ON-AI-Research-Engineer-ON-M5C-3G7/1319229600/",
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "NVIDIA",
+      "rule_based_count": 7,
+      "qwen_count": 4,
+      "only_in_rule_based": [
+        "https://careers.dexcom.com/careers/job/30552960?src=LinkedIn",
+        "https://www.ihirebiotechnology.com/jobs/view/514196502",
+        "https://www.linkedin.com/jobs/view/research-associate-i-heart-institute-ibrahim-lab-at-lensa-4392049045"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Naptha AI",
+      "rule_based_count": 2,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://newgrad.in/apply-now/ai-research-scientist-hiring-at-aryaxai-fresher-jobs-2025/",
+        "https://startup.jobs/ai-research-intern-tanium-7550558"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Netflix",
+      "rule_based_count": 3,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://djinni.co/jobs/812035-ml-engineer/",
+        "https://www.roberthalf.com/us/en/jobs/all/machine-learning-engineer"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Novateur Research Solutions",
+      "rule_based_count": 3,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://jobs.biospace.com/job/3034119/research-scientist-ai-ml-foundational-models/",
+        "https://www.tokyodev.com/companies/ai-robot-association/jobs/research-scientist-robotics"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "OpenAI",
+      "rule_based_count": 12,
+      "qwen_count": 2,
+      "only_in_rule_based": [
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning",
+        "https://jaabz.com/jobs/187430-software-engineer-aiml",
+        "https://jaabz.com/jobs/189398-embedded-software-engineer",
+        "https://jaabz.com/jobs/189461-research-engineer-frontier-red-team-autonomy?visa=1",
+        "https://jobs.norrsken.org/companies/instadeep/jobs/71333566-research-engineer-in-reinforcement-learning",
+        "https://jobs.utsouthwestern.edu/job/23168872/postdoctoral-researcher-data-science-and-ai-core-for-population-research-xie-lab-dallas-tx/",
+        "https://wellfound.com/jobs/4002525-ai-ml-engineer",
+        "https://www.ihirechemists.com/jobs/view/515129581",
+        "https://www.linkedin.com/jobs/view/staff-ai-research-scientist-applied-ai-google-cloud-at-google-4390741498",
+        "https://www.lockheedmartinjobs.com/job/highlands-ranch/ai-ml-research-engineer-level-2-5/694/93225007376",
+        "https://www.nasa.gov/careers/"
+      ],
+      "only_in_qwen": [
+        "https://jobsbyculture.com/companies/openai"
+      ],
+      "same_set": false
+    },
+    {
+      "company": "Opmed.ai",
+      "rule_based_count": 4,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://jobs.foundever.com/job/Remote-LLM-Engineer-REMOTE-Any/1304526800/",
+        "https://startup.jobs/machine-learningllm-engineer-connectly-3261751",
+        "https://www.eu-startups.com/job/senior-llm-engineer-2/"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Oscar AI",
+      "rule_based_count": 13,
+      "qwen_count": 12,
+      "only_in_rule_based": [
+        "https://wellfound.com/jobs/3536275-junior-ml-engineer-dev-rel"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Pace AI",
+      "rule_based_count": 4,
+      "qwen_count": 4,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Paradox AI",
+      "rule_based_count": 11,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://careers.astratech.ae/jobs/6873008-senior-ai-engineer-llm-engineer",
+        "https://careers.grovevc.com/companies/opmed-ai-2-a45091ec-b972-4741-9486-9580106baf11/jobs/53921611-llm-engineer",
+        "https://dev-korea.com/jobs/dimando-digital-llm-engineer-rag-applications",
+        "https://euremotejobs.com/job/llm-engineer/",
+        "https://jobs.foundever.com/job/Remote-LLM-Engineer-REMOTE-Any/1304526800/",
+        "https://startup.jobs/machine-learningllm-engineer-connectly-3261751",
+        "https://tooploox.teamtailor.com/jobs/4087943-nlp-llm-engineer",
+        "https://www.eu-startups.com/job/senior-llm-engineer-2/",
+        "https://www.myjobmag.com/job/applied-ai-llm-engineer-digital-health-solutions-resolve-to-save-lives",
+        "https://zerotaxjobs.com/companies/ai71/jobs/llm-engineer-cabtnjhd"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "PermitFlow",
+      "rule_based_count": 5,
+      "qwen_count": 5,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Perplexity",
+      "rule_based_count": 0,
+      "qwen_count": 0,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Perplexity AI",
+      "rule_based_count": 4,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Poly",
+      "rule_based_count": 5,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038",
+        "https://careers.deloitte.ca/job/Toronto,-ON-AI-Research-Engineer-ON-M5C-3G7/1319229600/",
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning",
+        "https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644",
+        "https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Quora",
+      "rule_based_count": 12,
+      "qwen_count": 5,
+      "only_in_rule_based": [
+        "https://jobgether.com/offer/69b57f2924d79271ee076d10-ai-engineer-new-grad-2025-2026---poe-remote",
+        "https://jobs.apple.com/en-us/details/200651818-0321/ai-machine-learning-engineer?team=SFTWR",
+        "https://jobs.generalcatalyst.com/companies/canva/jobs/72500290-senior-machine-learning-engineer-content-enrichment",
+        "https://www.linkedin.com/jobs/view/ai-engineer-remote-at-vikara-ai-4390716588",
+        "https://www.linkedin.com/jobs/view/ai-ml-engineer-remote-at-yo-it-consulting-4391252217",
+        "https://www.remoterocketship.com/company/mnr-technologies-global-pvt-ltd/jobs/ai-ml-engineer-india-remote/",
+        "https://www.remoterocketship.com/us/company/wand-ai/jobs/senior-machine-learning-engineer-united-states-remote/"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Qventus",
+      "rule_based_count": 3,
+      "qwen_count": 3,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Refuel AI",
+      "rule_based_count": 4,
+      "qwen_count": 4,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Remofirst",
+      "rule_based_count": 4,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Reprompt",
+      "rule_based_count": 5,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://www.ycombinator.com/jobs/location/india",
+        "https://www.ycombinator.com/jobs/location/philadelphia",
+        "https://www.ycombinator.com/jobs/role/finance/san-francisco-bay-area",
+        "https://www.ycombinator.com/jobs/role/operations/new-york",
+        "https://www.ycombinator.com/jobs/role/product-manager/new-york"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Runway",
+      "rule_based_count": 0,
+      "qwen_count": 0,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Rupayya",
+      "rule_based_count": 5,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://jaabz.com/jobs/187430-software-engineer-aiml",
+        "https://wellfound.com/jobs/4002525-ai-ml-engineer",
+        "https://www.iitjobs.com/job/ml-engineer-bengaluru-ka-india-ml-engineer-174228",
+        "https://www.linkedin.com/jobs/view/ai-engineer-–-data-engineering-experimentation-mid-senior-level-at-jobright-ai-4391213021"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Scale AI",
+      "rule_based_count": 2,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://careers.dexcom.com/careers/job/30552960?src=LinkedIn",
+        "https://jobs.nvidia.com/careers/job/893392500299?ncid=ref-inpa-"
+      ],
+      "only_in_qwen": [
+        "https://www.choppingblock.ai/companies/scale-ai"
+      ],
+      "same_set": false
+    },
+    {
+      "company": "Sekai",
+      "rule_based_count": 5,
+      "qwen_count": 5,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Smartly.io",
+      "rule_based_count": 3,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://www.aijobs.com/jobs/401212992-machine-learning-engineer",
+        "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-venmo-4221533961"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Spotify",
+      "rule_based_count": 1,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://www.jobleads.com/in/job/machine-learning-engineer-ii-genai-hiring-at-uber-fresher-jobs-2025--bengaluru--e9489730bb4dad1316b43a306c519d64c"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Stability AI",
+      "rule_based_count": 3,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://startup.jobs/senior-machine-learning-engineer-ai-platform-smartlyio-job-board-7396340",
+        "https://www.aijobs.com/jobs/401212992-machine-learning-engineer",
+        "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-venmo-4221533961"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Stochastic",
+      "rule_based_count": 13,
+      "qwen_count": 12,
+      "only_in_rule_based": [
+        "https://wellfound.com/jobs/3536275-junior-ml-engineer-dev-rel"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Storytime",
+      "rule_based_count": 4,
+      "qwen_count": 4,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Takeda",
+      "rule_based_count": 3,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://jobs.biospace.com/job/3034119/research-scientist-ai-ml-foundational-models/",
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-machine-learning-at-novateur-research-solutions-4385603661",
+        "https://www.tokyodev.com/companies/ai-robot-association/jobs/research-scientist-robotics"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Tavus",
+      "rule_based_count": 4,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Teton.ai",
+      "rule_based_count": 11,
+      "qwen_count": 3,
+      "only_in_rule_based": [
+        "https://app.welcometothejungle.com/jobs/1und4xWN",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist",
+        "https://climatebase.org/job/48665684/ai-research-scientist",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://simplify.jobs/p/7b08afd4-351c-41c0-972b-56b1c5b1be7b/AI-Research-Scientist",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818",
+        "https://www.moaijobs.com/job/ai-research-scientist-machine-learning-for-behavioral-ai-meta-9084"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Thaloz",
+      "rule_based_count": 4,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://careers.astratech.ae/jobs/6873008-senior-ai-engineer-llm-engineer",
+        "https://careers.paradox.ai/llm-engineer/job/29044229?location=emea",
+        "https://tooploox.teamtailor.com/jobs/4087943-nlp-llm-engineer",
+        "https://www.myjobmag.com/job/applied-ai-llm-engineer-digital-health-solutions-resolve-to-save-lives"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "The Homebase AI",
+      "rule_based_count": 0,
+      "qwen_count": 2,
+      "only_in_rule_based": [],
+      "only_in_qwen": [
+        "https://www.thehomebase.ai/ai-jobs/job-category/ai-solutions-architect",
+        "https://www.thehomebase.ai/job-categories/research-scientist"
+      ],
+      "same_set": false
+    },
+    {
+      "company": "Together AI",
+      "rule_based_count": 0,
+      "qwen_count": 0,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Tooploox",
+      "rule_based_count": 4,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://careers.astratech.ae/jobs/6873008-senior-ai-engineer-llm-engineer",
+        "https://careers.paradox.ai/llm-engineer/job/29044229?location=emea",
+        "https://www.myjobmag.com/job/applied-ai-llm-engineer-digital-health-solutions-resolve-to-save-lives"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Ubiminds",
+      "rule_based_count": 4,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Unlearn.AI",
+      "rule_based_count": 5,
+      "qwen_count": 5,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "Wand AI",
+      "rule_based_count": 3,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://jobgether.com/offer/69b57f2924d79271ee076d10-ai-engineer-new-grad-2025-2026---poe-remote",
+        "https://www.linkedin.com/jobs/view/ai-ml-engineer-remote-at-yo-it-consulting-4391252217"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Whiterabbit.ai",
+      "rule_based_count": 2,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Workato",
+      "rule_based_count": 2,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Wyndlabs",
+      "rule_based_count": 3,
+      "qwen_count": 0,
+      "only_in_rule_based": [
+        "https://startup.jobs/senior-machine-learning-engineer-ai-platform-smartlyio-job-board-7396340",
+        "https://www.aijobs.com/jobs/401212992-machine-learning-engineer",
+        "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-venmo-4221533961"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "Zep AI",
+      "rule_based_count": 0,
+      "qwen_count": 0,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    },
+    {
+      "company": "smartbrain.io",
+      "rule_based_count": 4,
+      "qwen_count": 1,
+      "only_in_rule_based": [
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "vidIQ",
+      "rule_based_count": 5,
+      "qwen_count": 4,
+      "only_in_rule_based": [
+        "https://wellfound.com/jobs/3704600-ml-engineer-biological-analysis-simulation"
+      ],
+      "only_in_qwen": [],
+      "same_set": false
+    },
+    {
+      "company": "xAI",
+      "rule_based_count": 0,
+      "qwen_count": 0,
+      "only_in_rule_based": [],
+      "only_in_qwen": [],
+      "same_set": true
+    }
+  ],
+  "totals": {
+    "company_count": 109,
+    "rule_based_total_links": 486,
+    "qwen_total_links": 204,
+    "companies_identical_sets": 30
+  }
+}

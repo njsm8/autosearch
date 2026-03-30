@@ -1,0 +1,1049 @@
+{
+  "generated_at": "2026-03-30T06:43:20.448232+00:00",
+  "source_file": "jobs/discovered_companies.json",
+  "method": "qwen2.5-coder:7b",
+  "companies": {
+    "AI71": {
+      "role": "LLMEngineer",
+      "location": "Abu Dhabi",
+      "apply_links": [
+        "https://tooploox.teamtailor.com/jobs/4087943-nlp-llm-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://tooploox.teamtailor.com/jobs/4087943-nlp-llm-engineer\"\n  ],\n  \"notes\": \"This URL is a job posting for AI71.\"\n}\n```"
+    },
+    "AIRobot Association": {
+      "role": "Research Scientist (Robotics)",
+      "location": "Tokyo, Japan",
+      "apply_links": [
+        "https://www.tokyodev.com/companies/ai-robot-association/jobs/research-scientist-robotics"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\"https://www.tokyodev.com/companies/ai-robot-association/jobs/research-scientist-robotics\"],\n  \"notes\": \"This URL is specific to the AIRobot Association and lists job postings.\"\n}\n```"
+    },
+    "Adept": {
+      "role": null,
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"All URLs are from generic job board homepages or category pages.\"\n}\n```"
+    },
+    "Alber Blanc": {
+      "role": "MLEngineer",
+      "location": "remote",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No URLs are relevant for applying or viewing specific job postings at Alber Blanc.\"\n}\n```"
+    },
+    "Alexsei": {
+      "role": "Principal AI Research Scientist",
+      "location": null,
+      "apply_links": [
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist\"\n  ],\n  \"notes\": \"One job posting for a specific role at Alexsei.\"\n}\n```"
+    },
+    "Anthropic": {
+      "role": null,
+      "location": null,
+      "apply_links": [
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://app.welcometothejungle.com/jobs/gNM5IUT4\",\n    \"https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818\"\n  ],\n  \"notes\": \"These URLs are specific job postings for Anthropic.\"\n}\n```"
+    },
+    "Applied Intuition": {
+      "role": "AI Infrastructure Engineer - Autonomy",
+      "location": null,
+      "apply_links": [
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning\"\n  ],\n  \"notes\": \"This is a job posting for Applied Intuition.\"\n}\n```"
+    },
+    "AryaX AI": {
+      "role": "AI Research Scientist Hiring",
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No valid job application URLs found for AryaX AI.\"\n}\n```"
+    },
+    "Astra Tech": {
+      "role": "SeniorAIEngineer (LLMEngineer)",
+      "location": null,
+      "apply_links": [
+        "https://careers.astratech.ae/jobs/6873008-senior-ai-engineer-llm-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://careers.astratech.ae/jobs/6873008-senior-ai-engineer-llm-engineer\"\n  ],\n  \"notes\": \"This URL is a job posting for Astra Tech.\"\n}\n```"
+    },
+    "Ataraxis AI": {
+      "role": "Research Scientist",
+      "location": "New York",
+      "apply_links": [
+        "https://wellfound.com/jobs/3235820-research-scientist",
+        "https://wellfound.com/jobs/3349873-applied-machine-learning-scientist",
+        "https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research",
+        "https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training"
+      ],
+      "error": null,
+      "_raw_response_tail": "/jobs/3349873-applied-machine-learning-scientist\",\n    \"https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research\",\n    \"https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist\",\n    \"https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training\"\n  ],\n  \"notes\": \"All URLs are job postings or application pages for Ataraxis AI.\"\n}\n```"
+    },
+    "Avenio AI": {
+      "role": "AI/LLM Engineer (Equity-Only)",
+      "location": "United States",
+      "apply_links": [
+        "https://www.linkedin.com/jobs/view/ai-llm-engineer-equity-only-at-avenio-ai-4390983304"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://www.linkedin.com/jobs/view/ai-llm-engineer-equity-only-at-avenio-ai-4390983304\"\n  ],\n  \"notes\": \"This is a job posting for Avenio AI.\"\n}\n```"
+    },
+    "Axle Mobility": {
+      "role": "Applied AI Engineer",
+      "location": "Los Angeles",
+      "apply_links": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "ps://wellfound.com/jobs/3610780-ai-engineer\",\n    \"https://wellfound.com/jobs/3625649-founding-ml-ai-engineer\",\n    \"https://wellfound.com/jobs/3390385-ai-product-engineer\",\n    \"https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote\",\n    \"https://wellfound.com/jobs/3416266-ai-engineer\"\n  ],\n  \"notes\": \"All URLs are job postings or application pages for Axle Mobility.\"\n}\n```"
+    },
+    "Bamboohr": {
+      "role": "Remote AI/MLEngineer",
+      "location": "Draper, Utah, United States",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No valid job application URLs for Bamboohr found.\"\n}\n```"
+    },
+    "Bards AI": {
+      "role": "Machine Learning Engineer",
+      "location": "Wroclaw, Poland",
+      "apply_links": [
+        "https://justjoin.it/job-offer/bards-ai-machine-learning-engineer-wroclaw-ai"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://justjoin.it/job-offer/bards-ai-machine-learning-engineer-wroclaw-ai\"\n  ],\n  \"notes\": \"This is a job posting page for Bards AI.\"\n}\n```"
+    },
+    "BeBee": {
+      "role": "Research Associate, Health Data Science [LKCMedicine]",
+      "location": "Singapore",
+      "apply_links": [
+        "https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038\"\n  ],\n  \"notes\": \"This URL is a specific job posting for BeBee.\"\n}\n```"
+    },
+    "BitTalent": {
+      "role": null,
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No valid job application or specific job posting URLs found for BitTalent.\"\n}\n```"
+    },
+    "Briink": {
+      "role": "AI/LLMEngineer",
+      "location": "Berlin, BERLIN",
+      "apply_links": [
+        "https://jobs.foundever.com/job/Remote-LLM-Engineer-REMOTE-Any/1304526800/"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://jobs.foundever.com/job/Remote-LLM-Engineer-REMOTE-Any/1304526800/\"\n  ],\n  \"notes\": \"This is a job posting page for Briink.\"\n}\n```"
+    },
+    "C3 AI": {
+      "role": "Data Scientist/Senior Data Scientist",
+      "location": "New York City",
+      "apply_links": [
+        "https://wellfound.com/jobs/3235820-research-scientist",
+        "https://wellfound.com/jobs/3349873-applied-machine-learning-scientist",
+        "https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research",
+        "https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training"
+      ],
+      "error": null,
+      "_raw_response_tail": "nd.com/jobs/3349873-applied-machine-learning-scientist\",\n    \"https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research\",\n    \"https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist\",\n    \"https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training\"\n  ],\n  \"notes\": \"All URLs are job postings or application pages for C3 AI.\"\n}\n```"
+    },
+    "CFDX": {
+      "role": "AI Research Scientist",
+      "location": null,
+      "apply_links": [
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist\"\n  ],\n  \"notes\": \"This is a job posting page for CFDX.\"\n}\n```"
+    },
+    "Canva": {
+      "role": "Senior Machine Learning Engineer - Content Enrichment",
+      "location": null,
+      "apply_links": [
+        "https://www.moaijobs.com/job/senior-research-scientist-multimodal-agents-canva-8986",
+        "https://www.moaijobs.com/job/senior-research-scientist-multimodal-agents-canva-4818"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://www.moaijobs.com/job/senior-research-scientist-multimodal-agents-canva-8986\",\n    \"https://www.moaijobs.com/job/senior-research-scientist-multimodal-agents-canva-4818\"\n  ],\n  \"notes\": \"These URLs are specific job postings for Canva.\"\n}\n```"
+    },
+    "Character.ai": {
+      "role": null,
+      "location": null,
+      "apply_links": [
+        "https://wellfound.com/jobs/2877434-machine-learning-infrastructure-engineer",
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training",
+        "https://wellfound.com/jobs/3416266-ai-engineer",
+        "https://wellfound.com/jobs/3249015-staff-research-engineer",
+        "https://wellfound.com/jobs/4025851-frontend-software-engineer",
+        "https://wellfound.com/jobs/3382543-artificial-intelligence-engineer-conversational-ai-m-a-advisory-platform",
+        "https://wellfound.com/jobs/3292772-business-development-representative-bdr-agentic-ai",
+        "https://wellfound.com/jobs/3545231-product-designer"
+      ],
+      "error": null,
+      "_raw_response_tail": "obs/4025851-frontend-software-engineer\",\n    \"https://wellfound.com/jobs/3382543-artificial-intelligence-engineer-conversational-ai-m-a-advisory-platform\",\n    \"https://wellfound.com/jobs/3292772-business-development-representative-bdr-agentic-ai\",\n    \"https://wellfound.com/jobs/3545231-product-designer\"\n  ],\n  \"notes\": \"These URLs are job postings or company pages related to Character.ai.\"\n}\n```"
+    },
+    "ChipStack": {
+      "role": "Founding Machine Learning Engineer",
+      "location": "San Francisco",
+      "apply_links": [
+        "https://wellfound.com/jobs/3081759-senior-data-scientist-llm-engineer",
+        "https://wellfound.com/jobs/3010839-gen-ai-llm-engineer",
+        "https://wellfound.com/jobs/3035020-staff-machine-learning-engineer-tech-lead"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://wellfound.com/jobs/3081759-senior-data-scientist-llm-engineer\",\n    \"https://wellfound.com/jobs/3010839-gen-ai-llm-engineer\",\n    \"https://wellfound.com/jobs/3035020-staff-machine-learning-engineer-tech-lead\"\n  ],\n  \"notes\": \"These URLs are specific job postings for ChipStack.\"\n}\n```"
+    },
+    "Cimulate": {
+      "role": "AI Research Engineer",
+      "location": null,
+      "apply_links": [
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning\"\n  ],\n  \"notes\": \"This URL is a job application page for Cimulate.\"\n}\n```"
+    },
+    "Climatebase": {
+      "role": "AI Research Scientist",
+      "location": "Hybrid, Remote",
+      "apply_links": [
+        "https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8\"\n  ],\n  \"notes\": \"This is a job posting page for Climatebase.\"\n}\n```"
+    },
+    "Cohere": {
+      "role": null,
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"All URLs are from the generic job board 'Hacker News' and not specific to Cohere.\"\n}\n```"
+    },
+    "Connectly": {
+      "role": "Machine Learning(LLM)Engineer",
+      "location": "San Francisco, United States",
+      "apply_links": [
+        "https://startup.jobs/machine-learningllm-engineer-connectly-3261751"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://startup.jobs/machine-learningllm-engineer-connectly-3261751\"\n  ],\n  \"notes\": \"This is a job posting page for Connectly.\"\n}\n```"
+    },
+    "Conviva": {
+      "role": "Senior LLM Engineer",
+      "location": "Foster City",
+      "apply_links": [
+        "https://wellfound.com/jobs/3081759-senior-data-scientist-llm-engineer",
+        "https://wellfound.com/jobs/3010839-gen-ai-llm-engineer",
+        "https://wellfound.com/jobs/3035020-staff-machine-learning-engineer-tech-lead"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://wellfound.com/jobs/3081759-senior-data-scientist-llm-engineer\",\n    \"https://wellfound.com/jobs/3010839-gen-ai-llm-engineer\",\n    \"https://wellfound.com/jobs/3035020-staff-machine-learning-engineer-tech-lead\"\n  ],\n  \"notes\": \"These URLs are specific job postings for Conviva.\"\n}\n```"
+    },
+    "Corning": {
+      "role": "AI/ML Engineer",
+      "location": "Gurgaon, India",
+      "apply_links": [
+        "https://corningjobs.corning.com/job/Gurgaon-AIML-Engineer-HR-122002/1376451800/"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://corningjobs.corning.com/job/Gurgaon-AIML-Engineer-HR-122002/1376451800/\"\n  ],\n  \"notes\": \"This is a job posting page for Corning.\"\n}\n```"
+    },
+    "Deep Genomics": {
+      "role": "Senior Machine Learning Engineer",
+      "location": "Cambridge, MA / Toronto / Remote",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"All URLs are generic job board homepages or category pages and do not contain specific job postings for Deep Genomics.\"\n}\n```"
+    },
+    "DeepMind": {
+      "role": "Research Engineer, CBRN",
+      "location": null,
+      "apply_links": [
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning\"\n  ],\n  \"notes\": \"This is a job posting for DeepMind.\"\n}\n```"
+    },
+    "Dimando Digital": {
+      "role": "LLMEngineer– RAG Applications",
+      "location": "Seoul",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No URLs are relevant for applying or viewing specific job postings at Dimando Digital.\"\n}\n```"
+    },
+    "Docugami": {
+      "role": "AI Research Scientist",
+      "location": "Remote",
+      "apply_links": [
+        "https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8\"\n  ],\n  \"notes\": \"One job posting for a role at Docugami.\"\n}\n```"
+    },
+    "Dukaan": {
+      "role": "Gen AI &LLMEngineer",
+      "location": "Bangalore Urban",
+      "apply_links": [
+        "https://wellfound.com/jobs/3081759-senior-data-scientist-llm-engineer",
+        "https://wellfound.com/jobs/3010839-gen-ai-llm-engineer",
+        "https://wellfound.com/jobs/3035020-staff-machine-learning-engineer-tech-lead"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://wellfound.com/jobs/3081759-senior-data-scientist-llm-engineer\",\n    \"https://wellfound.com/jobs/3010839-gen-ai-llm-engineer\",\n    \"https://wellfound.com/jobs/3035020-staff-machine-learning-engineer-tech-lead\"\n  ],\n  \"notes\": \"These URLs are specific job postings for Dukaan.\"\n}\n```"
+    },
+    "Easy Healthcare Corporation": {
+      "role": "AI Research Scientist",
+      "location": "Remote",
+      "apply_links": [
+        "https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8\",\n    \"https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547\"\n  ],\n  \"notes\": \"These URLs are job postings or application pages for Easy Healthcare Corporation.\"\n}\n```"
+    },
+    "Edison Scientific": {
+      "role": null,
+      "location": "San Francisco, Remote",
+      "apply_links": [
+        "https://wellfound.com/jobs/2877434-machine-learning-infrastructure-engineer",
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training",
+        "https://wellfound.com/jobs/3416266-ai-engineer",
+        "https://wellfound.com/jobs/3249015-staff-research-engineer",
+        "https://wellfound.com/jobs/3235820-research-scientist",
+        "https://wellfound.com/jobs/3349873-applied-machine-learning-scientist",
+        "https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research",
+        "https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist"
+      ],
+      "error": null,
+      "_raw_response_tail": "r\",\n    \"https://wellfound.com/jobs/3235820-research-scientist\",\n    \"https://wellfound.com/jobs/3349873-applied-machine-learning-scientist\",\n    \"https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research\",\n    \"https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist\"\n  ],\n  \"notes\": \"These URLs are job postings or application pages for Edison Scientific.\"\n}\n```"
+    },
+    "Elicit": {
+      "role": "AI research assistant",
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No valid job application or specific role URLs found for Elicit.\"\n}\n```"
+    },
+    "Entangle Labs": {
+      "role": "Junior AI Engineer",
+      "location": "Remote",
+      "apply_links": [
+        "https://himalayas.app/companies/entangle-labs/jobs/junior-ai-engineer-2536152426"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\"https://himalayas.app/companies/entangle-labs/jobs/junior-ai-engineer-2536152426\"],\n  \"notes\": \"This URL is a job posting for Entangle Labs.\"\n}\n```"
+    },
+    "FIT:MATCH.ai": {
+      "role": "Remote Machine Learning Engineer",
+      "location": "New York, NY",
+      "apply_links": [
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562\"\n  ],\n  \"notes\": \"This is a job posting page for FIT:MATCH.ai.\"\n}\n```"
+    },
+    "FUTO": {
+      "role": "Machine Learning Researcher or Engineer",
+      "location": "Austin, TX / Remote",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"All URLs are news articles or unrelated to FUTO.\"\n}\n```"
+    },
+    "Fern": {
+      "role": "AI Engineer",
+      "location": "NYC",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No URLs provided are specific job postings for Fern or clearly related to the company.\"\n}\n```"
+    },
+    "Fieldguide": {
+      "role": "AI Engineer",
+      "location": "San Francisco",
+      "apply_links": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer",
+        "https://wellfound.com/jobs/2877434-machine-learning-infrastructure-engineer",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training",
+        "https://wellfound.com/jobs/3249015-staff-research-engineer",
+        "https://wellfound.com/jobs/4025851-frontend-software-engineer",
+        "https://wellfound.com/jobs/3382543-artificial-intelligence-engineer-conversational-ai-m-a-advisory-platform",
+        "https://wellfound.com/jobs/3292772-business-development-representative-bdr-agentic-ai"
+      ],
+      "error": null,
+      "_raw_response_tail": "s/3249015-staff-research-engineer\",\n    \"https://wellfound.com/jobs/4025851-frontend-software-engineer\",\n    \"https://wellfound.com/jobs/3382543-artificial-intelligence-engineer-conversational-ai-m-a-advisory-platform\",\n    \"https://wellfound.com/jobs/3292772-business-development-representative-bdr-agentic-ai\"\n  ],\n  \"notes\": \"These URLs are job postings or application pages for Fieldguide.\"\n}\n```"
+    },
+    "Foundever": {
+      "role": "LLMEngineer",
+      "location": "Remote, Any Location",
+      "apply_links": [
+        "https://jobs.foundever.com/job/Remote-LLM-Engineer-REMOTE-Any/1304526800/"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://jobs.foundever.com/job/Remote-LLM-Engineer-REMOTE-Any/1304526800/\"\n  ],\n  \"notes\": \"This is a job posting page for Foundever.\"\n}\n```"
+    },
+    "FurtherAI": {
+      "role": null,
+      "location": "world class Location Data",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No valid job application URLs found for FurtherAI.\"\n}\n```"
+    },
+    "GE Aerospace Research": {
+      "role": "Lead Engineer - Machine Learning",
+      "location": "Bengaluru, Karnātaka, India",
+      "apply_links": [
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning\"\n  ],\n  \"notes\": \"This is a job application page for GE Aerospace Research.\"\n}\n```"
+    },
+    "Gather": {
+      "role": "Founding MLEngineer-AI",
+      "location": "remote",
+      "apply_links": [
+        "https://dynamitejobs.com/company/gather/remote-job/founding-ml-engineer-ai"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://dynamitejobs.com/company/gather/remote-job/founding-ml-engineer-ai\"\n  ],\n  \"notes\": \"This is the only URL that clearly points to a job posting for Gather.\"\n}\n```"
+    },
+    "Gatik AI": {
+      "role": "AI Research Scientist",
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No URLs are relevant for applying to or viewing specific job postings at Gatik AI.\"\n}\n```"
+    },
+    "GenAI": {
+      "role": "Machine Learning Engineer II",
+      "location": "Bengaluru",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No valid job application or specific job posting URLs found for GenAI.\"\n}\n```"
+    },
+    "GenBio AI": {
+      "role": "Research Scientist (AI)",
+      "location": "Palo Alto, CA",
+      "apply_links": [
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-interactome-at-genbio-ai-4183973110"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://www.linkedin.com/jobs/view/research-scientist-ai-interactome-at-genbio-ai-4183973110\"\n  ],\n  \"notes\": \"This is a job posting for GenBio AI.\"\n}\n```"
+    },
+    "GenBioAI": {
+      "role": "Research Scientist (AI)",
+      "location": "Palo Alto, CA",
+      "apply_links": [
+        "https://jobs.biospace.com/job/3034119/research-scientist-ai-ml-foundational-models/"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://jobs.biospace.com/job/3034119/research-scientist-ai-ml-foundational-models/\"\n  ],\n  \"notes\": \"This URL is a specific job posting for GenBioAI.\"\n}\n```"
+    },
+    "Gyrus.AI": {
+      "role": "AI/ML Engineer",
+      "location": "Bengaluru",
+      "apply_links": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "n\n{\n  \"urls\": [\n    \"https://wellfound.com/jobs/3610780-ai-engineer\",\n    \"https://wellfound.com/jobs/3625649-founding-ml-ai-engineer\",\n    \"https://wellfound.com/jobs/3390385-ai-product-engineer\",\n    \"https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote\",\n    \"https://wellfound.com/jobs/3416266-ai-engineer\"\n  ],\n  \"notes\": \"These URLs are job postings for Gyrus.AI.\"\n}\n```"
+    },
+    "Hexo": {
+      "role": "AI/ML Engineer",
+      "location": "San Francisco, Bangalore Urban",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No URLs are specific to Hexo.\"\n}\n```"
+    },
+    "Huawei": {
+      "role": "Research Scientist - AI Agent (Contractor)",
+      "location": "Huawei",
+      "apply_links": [
+        "https://www.diversifying.io/jobs/453554493-research-scientist-ai-agent-contractor-at-huawei"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://www.diversifying.io/jobs/453554493-research-scientist-ai-agent-contractor-at-huawei\"\n  ],\n  \"notes\": \"One job posting clearly related to Huawei.\"\n}\n```"
+    },
+    "Hugging Face": {
+      "role": "Cloud Machine Learning Engineer",
+      "location": "US/Remote",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No valid job application URLs found for Hugging Face.\"\n}\n```"
+    },
+    "Hum.ai": {
+      "role": "AI Research Scientist",
+      "location": "Remote",
+      "apply_links": [
+        "https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8\"\n  ],\n  \"notes\": \"This is a job posting page for Hum.ai.\"\n}\n```"
+    },
+    "Inflection AI": {
+      "role": null,
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"All URLs are generic job board homepages or category pages.\"\n}\n```"
+    },
+    "InstaDeep": {
+      "role": "Research Engineer in Reinforcement Learning",
+      "location": null,
+      "apply_links": [
+        "https://jobs.norrsken.org/companies/instadeep/jobs/71333566-research-engineer-in-reinforcement-learning"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://jobs.norrsken.org/companies/instadeep/jobs/71333566-research-engineer-in-reinforcement-learning\"\n  ],\n  \"notes\": \"This is a job posting page for InstaDeep.\"\n}\n```"
+    },
+    "JUST ADD AI GmbH": {
+      "role": "Chatbot LLM Engineer",
+      "location": "Remote",
+      "apply_links": [
+        "https://www.remoterocketship.com/company/justadd-ai/jobs/chatbot-llm-engineer-worldwide-remote/"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://www.remoterocketship.com/company/justadd-ai/jobs/chatbot-llm-engineer-worldwide-remote/\"\n  ],\n  \"notes\": \"This URL is a job posting for 'JUST ADD AI GmbH' and allows candidates to apply.\"\n}\n```"
+    },
+    "Keeling Labs": {
+      "role": "ML Engineer for Applied ML in the Grid",
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"All URLs are from generic job board homepages or category pages and do not contain specific job postings for Keeling Labs.\"\n}\n```"
+    },
+    "Kitware": {
+      "role": "Technical Leader of Scientific AI Research",
+      "location": "New York",
+      "apply_links": [
+        "https://wellfound.com/jobs/3235820-research-scientist",
+        "https://wellfound.com/jobs/3349873-applied-machine-learning-scientist",
+        "https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research",
+        "https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training"
+      ],
+      "error": null,
+      "_raw_response_tail": ".com/jobs/3349873-applied-machine-learning-scientist\",\n    \"https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research\",\n    \"https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist\",\n    \"https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training\"\n  ],\n  \"notes\": \"All URLs are job postings or application pages for Kitware.\"\n}\n```"
+    },
+    "L2 Labs": {
+      "role": "AI Engineer",
+      "location": "New York City",
+      "apply_links": [
+        "https://wellfound.com/jobs/3075250-software-engineer-machine-learning",
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3151084-lead-ml-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3704600-ml-engineer-biological-analysis-simulation",
+        "https://wellfound.com/jobs/2877434-machine-learning-infrastructure-engineer",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training",
+        "https://wellfound.com/jobs/3416266-ai-engineer",
+        "https://wellfound.com/jobs/3249015-staff-research-engineer",
+        "https://wellfound.com/jobs/3382543-artificial-intelligence-engineer-conversational-ai-m-a-advisory-platform"
+      ],
+      "error": null,
+      "_raw_response_tail": "\",\n    \"https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training\",\n    \"https://wellfound.com/jobs/3416266-ai-engineer\",\n    \"https://wellfound.com/jobs/3249015-staff-research-engineer\",\n    \"https://wellfound.com/jobs/3382543-artificial-intelligence-engineer-conversational-ai-m-a-advisory-platform\"\n  ],\n  \"notes\": \"These URLs are job postings for L2 Labs.\"\n}\n```"
+    },
+    "LatentView Analytics": {
+      "role": "AI/MLEngineer",
+      "location": "United States, remote",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No URLs are relevant for applying to or viewing specific job postings at LatentView Analytics.\"\n}\n```"
+    },
+    "Lendbuzz": {
+      "role": "AI Research Scientist (LLMs)",
+      "location": null,
+      "apply_links": [
+        "https://wellfound.com/jobs/3235820-research-scientist",
+        "https://wellfound.com/jobs/3349873-applied-machine-learning-scientist",
+        "https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research",
+        "https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training"
+      ],
+      "error": null,
+      "_raw_response_tail": "  \"https://wellfound.com/jobs/3349873-applied-machine-learning-scientist\",\n    \"https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research\",\n    \"https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist\",\n    \"https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training\"\n  ],\n  \"notes\": \"All URLs are job postings for Lendbuzz.\"\n}\n```"
+    },
+    "Lockheed Martin": {
+      "role": "AI/ML Research Engineer (Level 2 - 5)",
+      "location": null,
+      "apply_links": [
+        "https://www.lockheedmartinjobs.com/job/highlands-ranch/ai-ml-research-engineer-level-2-5/694/93225007376"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://www.lockheedmartinjobs.com/job/highlands-ranch/ai-ml-research-engineer-level-2-5/694/93225007376\"\n  ],\n  \"notes\": \"This is a job posting page for Lockheed Martin.\"\n}\n```"
+    },
+    "Mistral AI": {
+      "role": null,
+      "location": null,
+      "apply_links": [
+        "https://www.thehomebase.ai/job-categories/research-scientist",
+        "https://www.thehomebase.ai/ai-jobs/job-category/ai-solutions-architect"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://www.thehomebase.ai/job-categories/research-scientist\",\n    \"https://www.thehomebase.ai/ai-jobs/job-category/ai-solutions-architect\"\n  ],\n  \"notes\": \"These URLs are job categories related to Mistral AI.\"\n}\n```"
+    },
+    "MoaiJobs": {
+      "role": "AI Research Engineer - Computer Vision",
+      "location": "Helsinki",
+      "apply_links": [
+        "https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644",
+        "https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644\",\n    \"https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933\"\n  ],\n  \"notes\": \"These URLs are specific job postings for MoaiJobs.\"\n}\n```"
+    },
+    "NVIDIA": {
+      "role": "Research Scientist, Fundamental Generative AI",
+      "location": "US, CA, Santa Clara",
+      "apply_links": [
+        "https://jobs.nvidia.com/careers/job/893393154096?ncid=ref-inpa-",
+        "https://jobs.nvidia.com/careers/job/893393263745?ncid=ref-inpa-",
+        "https://jobs.nvidia.com/careers/job/893393731927?ncid=ref-inpa-",
+        "https://jobs.nvidia.com/careers/job/893392500299?ncid=ref-inpa-"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://jobs.nvidia.com/careers/job/893393154096?ncid=ref-inpa-\",\n    \"https://jobs.nvidia.com/careers/job/893393263745?ncid=ref-inpa-\",\n    \"https://jobs.nvidia.com/careers/job/893393731927?ncid=ref-inpa-\",\n    \"https://jobs.nvidia.com/careers/job/893392500299?ncid=ref-inpa-\"\n  ],\n  \"notes\": \"These URLs are job postings for NVIDIA.\"\n}\n```"
+    },
+    "Naptha AI": {
+      "role": "Research Scientist (Test Time Compute)",
+      "location": "Remote",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No valid job application or specific role URLs found for Naptha AI.\"\n}\n```"
+    },
+    "Netflix": {
+      "role": "Machine Learning Engineer",
+      "location": "gaming space",
+      "apply_links": [
+        "https://www.linkedin.com/jobs/view/4379674218"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://www.linkedin.com/jobs/view/4379674218\"\n  ],\n  \"notes\": \"This is a specific job posting for Netflix.\"\n}\n```"
+    },
+    "Novateur Research Solutions": {
+      "role": "Research Scientist - AI",
+      "location": "Northern Virginia",
+      "apply_links": [
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-machine-learning-at-novateur-research-solutions-4385603661"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://www.linkedin.com/jobs/view/research-scientist-ai-machine-learning-at-novateur-research-solutions-4385603661\"\n  ],\n  \"notes\": \"One job posting for Novateur Research Solutions.\"\n}\n```"
+    },
+    "OpenAI": {
+      "role": "AI Deployment Engineer",
+      "location": "Bengaluru",
+      "apply_links": [
+        "https://jobsbyculture.com/companies/openai",
+        "https://app.welcometothejungle.com/jobs/j69fS5VG/company"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://jobsbyculture.com/companies/openai\",\n    \"https://app.welcometothejungle.com/jobs/j69fS5VG/company\"\n  ],\n  \"notes\": \"These URLs are specific job postings or company pages for OpenAI.\"\n}\n```"
+    },
+    "Opmed.ai": {
+      "role": "LLMEngineer",
+      "location": "Raanana, Israel",
+      "apply_links": [
+        "https://careers.grovevc.com/companies/opmed-ai-2-a45091ec-b972-4741-9486-9580106baf11/jobs/53921611-llm-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://careers.grovevc.com/companies/opmed-ai-2-a45091ec-b972-4741-9486-9580106baf11/jobs/53921611-llm-engineer\"\n  ],\n  \"notes\": \"This URL is a job posting page for Opmed.ai.\"\n}\n```"
+    },
+    "Oscar AI": {
+      "role": "Founding ML/AI Engineer",
+      "location": "Washington DC",
+      "apply_links": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer",
+        "https://wellfound.com/jobs/3075250-software-engineer-machine-learning",
+        "https://wellfound.com/jobs/3151084-lead-ml-engineer",
+        "https://wellfound.com/jobs/3704600-ml-engineer-biological-analysis-simulation",
+        "https://wellfound.com/jobs/3343002-ai-ml-engineer-remote",
+        "https://wellfound.com/jobs/3535233-ai-ml-engineer",
+        "https://wellfound.com/jobs/1538435-senior-machine-learning-engineer-europe",
+        "https://wellfound.com/jobs/1450954-ai-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "m/jobs/3704600-ml-engineer-biological-analysis-simulation\",\n    \"https://wellfound.com/jobs/3343002-ai-ml-engineer-remote\",\n    \"https://wellfound.com/jobs/3535233-ai-ml-engineer\",\n    \"https://wellfound.com/jobs/1538435-senior-machine-learning-engineer-europe\",\n    \"https://wellfound.com/jobs/1450954-ai-engineer\"\n  ],\n  \"notes\": \"All URLs are job postings or application pages for Oscar AI.\"\n}\n```"
+    },
+    "Pace AI": {
+      "role": "MachineLearningEngineer",
+      "location": "San Francisco",
+      "apply_links": [
+        "https://wellfound.com/jobs/2866053-machine-learning-gen-ai-engineer",
+        "https://wellfound.com/jobs/3031534-machine-learning-engineer",
+        "https://wellfound.com/jobs/2127538-machine-learning-engineer",
+        "https://wellfound.com/jobs/3071544-machine-learning-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://wellfound.com/jobs/2866053-machine-learning-gen-ai-engineer\",\n    \"https://wellfound.com/jobs/3031534-machine-learning-engineer\",\n    \"https://wellfound.com/jobs/2127538-machine-learning-engineer\",\n    \"https://wellfound.com/jobs/3071544-machine-learning-engineer\"\n  ],\n  \"notes\": \"These URLs are specific job postings for Pace AI.\"\n}\n```"
+    },
+    "Paradox AI": {
+      "role": "LLMEngineer",
+      "location": "Tel Aviv-Yafo, Tel Aviv with Paradox",
+      "apply_links": [
+        "https://careers.paradox.ai/llm-engineer/job/29044229?location=emea"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://careers.paradox.ai/llm-engineer/job/29044229?location=emea\"\n  ],\n  \"notes\": \"One job posting for Paradox AI.\"\n}\n```"
+    },
+    "PermitFlow": {
+      "role": "Applied AI Engineer",
+      "location": "New York City",
+      "apply_links": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "  \"https://wellfound.com/jobs/3610780-ai-engineer\",\n    \"https://wellfound.com/jobs/3625649-founding-ml-ai-engineer\",\n    \"https://wellfound.com/jobs/3390385-ai-product-engineer\",\n    \"https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote\",\n    \"https://wellfound.com/jobs/3416266-ai-engineer\"\n  ],\n  \"notes\": \"All URLs are job postings for specific roles at PermitFlow.\"\n}\n```"
+    },
+    "Perplexity": {
+      "role": null,
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"All URLs are generic job board homepages or category pages.\"\n}\n```"
+    },
+    "Perplexity AI": {
+      "role": "AI Research Scientist",
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No URLs are relevant for Perplexity AI.\"\n}\n```"
+    },
+    "Poly": {
+      "role": "AI Research Engineer",
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No URLs are relevant for Poly.\"\n}\n```"
+    },
+    "Quora": {
+      "role": "AI Engineer New Grad 2025-2026 - Poe (Remote)",
+      "location": "Remote",
+      "apply_links": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "  \"https://wellfound.com/jobs/3610780-ai-engineer\",\n    \"https://wellfound.com/jobs/3625649-founding-ml-ai-engineer\",\n    \"https://wellfound.com/jobs/3390385-ai-product-engineer\",\n    \"https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote\",\n    \"https://wellfound.com/jobs/3416266-ai-engineer\"\n  ],\n  \"notes\": \"These URLs are job postings or application pages for Quora.\"\n}\n```"
+    },
+    "Qventus": {
+      "role": "Senior Data Scientist /LLMEngineer",
+      "location": null,
+      "apply_links": [
+        "https://wellfound.com/jobs/3081759-senior-data-scientist-llm-engineer",
+        "https://wellfound.com/jobs/3010839-gen-ai-llm-engineer",
+        "https://wellfound.com/jobs/3035020-staff-machine-learning-engineer-tech-lead"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://wellfound.com/jobs/3081759-senior-data-scientist-llm-engineer\",\n    \"https://wellfound.com/jobs/3010839-gen-ai-llm-engineer\",\n    \"https://wellfound.com/jobs/3035020-staff-machine-learning-engineer-tech-lead\"\n  ],\n  \"notes\": \"These URLs are specific job postings for Qventus.\"\n}\n```"
+    },
+    "Refuel AI": {
+      "role": "MachineLearningEngineer",
+      "location": "San Francisco",
+      "apply_links": [
+        "https://wellfound.com/jobs/2866053-machine-learning-gen-ai-engineer",
+        "https://wellfound.com/jobs/3031534-machine-learning-engineer",
+        "https://wellfound.com/jobs/2127538-machine-learning-engineer",
+        "https://wellfound.com/jobs/3071544-machine-learning-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://wellfound.com/jobs/2866053-machine-learning-gen-ai-engineer\",\n    \"https://wellfound.com/jobs/3031534-machine-learning-engineer\",\n    \"https://wellfound.com/jobs/2127538-machine-learning-engineer\",\n    \"https://wellfound.com/jobs/3071544-machine-learning-engineer\"\n  ],\n  \"notes\": \"These URLs are specific job postings for Refuel AI.\"\n}\n```"
+    },
+    "Remofirst": {
+      "role": "Remote AI/ML Engineer",
+      "location": "remote",
+      "apply_links": [
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\"https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst\"],\n  \"notes\": \"This URL is a job posting for Remofirst.\"\n}\n```"
+    },
+    "Reprompt": {
+      "role": "AI Engineer",
+      "location": "world class Location Data",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"All URLs are generic job board pages and do not lead to specific job postings for Reprompt.\"\n}\n```"
+    },
+    "Runway": {
+      "role": null,
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"All URLs are generic job board homepages or category pages.\"\n}\n```"
+    },
+    "Rupayya": {
+      "role": "AI/ML Engineer",
+      "location": "Bhagalpur, India",
+      "apply_links": [
+        "https://corningjobs.corning.com/job/Gurgaon-AIML-Engineer-HR-122002/1376451800/"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://corningjobs.corning.com/job/Gurgaon-AIML-Engineer-HR-122002/1376451800/\"\n  ],\n  \"notes\": \"One job posting for Rupayya\"\n}\n```"
+    },
+    "Scale AI": {
+      "role": null,
+      "location": null,
+      "apply_links": [
+        "https://www.choppingblock.ai/companies/scale-ai"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://www.choppingblock.ai/companies/scale-ai\"\n  ],\n  \"notes\": \"The URL is a company page that likely contains job postings.\"\n}\n```"
+    },
+    "Sekai": {
+      "role": "Machine Learning Engineer (AI + Recommendation Engine)",
+      "location": null,
+      "apply_links": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "``json\n{\n  \"urls\": [\n    \"https://wellfound.com/jobs/3610780-ai-engineer\",\n    \"https://wellfound.com/jobs/3625649-founding-ml-ai-engineer\",\n    \"https://wellfound.com/jobs/3390385-ai-product-engineer\",\n    \"https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote\",\n    \"https://wellfound.com/jobs/3416266-ai-engineer\"\n  ],\n  \"notes\": \"All URLs are job postings for Sekai.\"\n}\n```"
+    },
+    "Smartly.io": {
+      "role": "Senior Machine Learning Engineer (AI Platform)",
+      "location": null,
+      "apply_links": [
+        "https://startup.jobs/senior-machine-learning-engineer-ai-platform-smartlyio-job-board-7396340"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://startup.jobs/senior-machine-learning-engineer-ai-platform-smartlyio-job-board-7396340\"\n  ],\n  \"notes\": \"This URL is a job posting specifically for Smartly.io.\"\n}\n```"
+    },
+    "Spotify": {
+      "role": "Machine Learning Engineer",
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No valid job application or specific role URLs found for Spotify.\"\n}\n```"
+    },
+    "Stability AI": {
+      "role": "Machine Learning Engineer",
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No valid job application or specific job posting URLs found for Stability AI.\"\n}\n```"
+    },
+    "Stochastic": {
+      "role": "AI Engineer",
+      "location": "New York City",
+      "apply_links": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer",
+        "https://wellfound.com/jobs/3075250-software-engineer-machine-learning",
+        "https://wellfound.com/jobs/3151084-lead-ml-engineer",
+        "https://wellfound.com/jobs/3704600-ml-engineer-biological-analysis-simulation",
+        "https://wellfound.com/jobs/3343002-ai-ml-engineer-remote",
+        "https://wellfound.com/jobs/3535233-ai-ml-engineer",
+        "https://wellfound.com/jobs/1538435-senior-machine-learning-engineer-europe",
+        "https://wellfound.com/jobs/1450954-ai-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "jobs/3704600-ml-engineer-biological-analysis-simulation\",\n    \"https://wellfound.com/jobs/3343002-ai-ml-engineer-remote\",\n    \"https://wellfound.com/jobs/3535233-ai-ml-engineer\",\n    \"https://wellfound.com/jobs/1538435-senior-machine-learning-engineer-europe\",\n    \"https://wellfound.com/jobs/1450954-ai-engineer\"\n  ],\n  \"notes\": \"All URLs are job postings or application pages for Stochastic.\"\n}\n```"
+    },
+    "Storytime": {
+      "role": "MachineLearningEngineer",
+      "location": "San Francisco",
+      "apply_links": [
+        "https://wellfound.com/jobs/2866053-machine-learning-gen-ai-engineer",
+        "https://wellfound.com/jobs/3031534-machine-learning-engineer",
+        "https://wellfound.com/jobs/2127538-machine-learning-engineer",
+        "https://wellfound.com/jobs/3071544-machine-learning-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://wellfound.com/jobs/2866053-machine-learning-gen-ai-engineer\",\n    \"https://wellfound.com/jobs/3031534-machine-learning-engineer\",\n    \"https://wellfound.com/jobs/2127538-machine-learning-engineer\",\n    \"https://wellfound.com/jobs/3071544-machine-learning-engineer\"\n  ],\n  \"notes\": \"These URLs are specific job postings for Storytime.\"\n}\n```"
+    },
+    "Takeda": {
+      "role": "Research Scientist AI/ML Foundational Models",
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No URLs are valid for applying to or viewing specific job postings at Takeda.\"\n}\n```"
+    },
+    "Tavus": {
+      "role": "AI Research Scientist",
+      "location": "New York, NY",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No valid job application URLs for Tavus found.\"\n}\n```"
+    },
+    "Teton.ai": {
+      "role": "AI Research Scientist",
+      "location": "Hybrid Remote",
+      "apply_links": [
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8",
+        "https://meetfrank.com/jobs/tetonai/ai-research-scientist"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://app.welcometothejungle.com/jobs/gNM5IUT4\",\n    \"https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8\",\n    \"https://meetfrank.com/jobs/tetonai/ai-research-scientist\"\n  ],\n  \"notes\": \"These URLs are specific job postings for Teton.ai.\"\n}\n```"
+    },
+    "Thaloz": {
+      "role": "LLMEngineer",
+      "location": "remote",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No URLs are relevant for applying or viewing specific job postings at Thaloz.\"\n}\n```"
+    },
+    "The Homebase AI": {
+      "role": "AI Research Scientist",
+      "location": null,
+      "apply_links": [
+        "https://www.thehomebase.ai/job-categories/research-scientist",
+        "https://www.thehomebase.ai/ai-jobs/job-category/ai-solutions-architect"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://www.thehomebase.ai/job-categories/research-scientist\",\n    \"https://www.thehomebase.ai/ai-jobs/job-category/ai-solutions-architect\"\n  ],\n  \"notes\": \"These URLs are specific job categories for The Homebase AI.\"\n}\n```"
+    },
+    "Together AI": {
+      "role": null,
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"All URLs are from the generic job board 'Hacker News' and not specific to Together AI.\"\n}\n```"
+    },
+    "Tooploox": {
+      "role": "NLP&LLMEngineer",
+      "location": null,
+      "apply_links": [
+        "https://tooploox.teamtailor.com/jobs/4087943-nlp-llm-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://tooploox.teamtailor.com/jobs/4087943-nlp-llm-engineer\"\n  ],\n  \"notes\": \"Only one URL is relevant to Tooploox.\"\n}\n```"
+    },
+    "Ubiminds": {
+      "role": "ML/AI Engineer",
+      "location": "remote",
+      "apply_links": [
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442\"\n  ],\n  \"notes\": \"This URL is specific to Ubiminds and shows a job posting for an ML/AI Engineer.\"\n}\n```"
+    },
+    "Unlearn.AI": {
+      "role": "Applied Machine Learning Scientist",
+      "location": "San Francisco",
+      "apply_links": [
+        "https://wellfound.com/jobs/3235820-research-scientist",
+        "https://wellfound.com/jobs/3349873-applied-machine-learning-scientist",
+        "https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research",
+        "https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training"
+      ],
+      "error": null,
+      "_raw_response_tail": "nd.com/jobs/3349873-applied-machine-learning-scientist\",\n    \"https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research\",\n    \"https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist\",\n    \"https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training\"\n  ],\n  \"notes\": \"All URLs are job postings or roles clearly at Unlearn.AI.\"\n}\n```"
+    },
+    "Wand AI": {
+      "role": "Senior Machine Learning Engineer",
+      "location": "Remote",
+      "apply_links": [
+        "https://www.remoterocketship.com/us/company/wand-ai/jobs/senior-machine-learning-engineer-united-states-remote/"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://www.remoterocketship.com/us/company/wand-ai/jobs/senior-machine-learning-engineer-united-states-remote/\"\n  ],\n  \"notes\": \"This URL is a job posting page for Wand AI.\"\n}\n```"
+    },
+    "Whiterabbit.ai": {
+      "role": "Research Scientist Intern",
+      "location": "Remote",
+      "apply_links": [
+        "https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\"https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8\"],\n  \"notes\": \"This is a job posting page for Whiterabbit.ai.\"\n}\n```"
+    },
+    "Workato": {
+      "role": "Senior AI Research Scientist",
+      "location": "Welcome to the Jungle",
+      "apply_links": [
+        "https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8\"\n  ],\n  \"notes\": \"This is a job posting page for Workato.\"\n}\n```"
+    },
+    "Wyndlabs": {
+      "role": "Web3 Machine Learning Engineer",
+      "location": "Remote",
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"No URLs provided are specific job postings for Wyndlabs.\"\n}\n```"
+    },
+    "Zep AI": {
+      "role": "null",
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"All URLs are from the generic job board 'news.ycombinator.com' and do not contain specific job postings for Zep AI.\"\n}\n```"
+    },
+    "smartbrain.io": {
+      "role": "AI/MLEngineer",
+      "location": "remote",
+      "apply_links": [
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\"https://smartbrain.io/jobs/project/ml-engineer/N9prLaE\"],\n  \"notes\": \"This URL is a specific job posting for smartbrain.io.\"\n}\n```"
+    },
+    "vidIQ": {
+      "role": "AI/ML Engineer (Remote)",
+      "location": "California, Texas",
+      "apply_links": [
+        "https://wellfound.com/jobs/3075250-software-engineer-machine-learning",
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3151084-lead-ml-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer"
+      ],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [\n    \"https://wellfound.com/jobs/3075250-software-engineer-machine-learning\",\n    \"https://wellfound.com/jobs/3610780-ai-engineer\",\n    \"https://wellfound.com/jobs/3151084-lead-ml-engineer\",\n    \"https://wellfound.com/jobs/3625649-founding-ml-ai-engineer\"\n  ],\n  \"notes\": \"These URLs are job postings for vidIQ.\"\n}\n```"
+    },
+    "xAI": {
+      "role": null,
+      "location": null,
+      "apply_links": [],
+      "error": null,
+      "_raw_response_tail": "```json\n{\n  \"urls\": [],\n  \"notes\": \"All URLs are from the generic job board 'news.ycombinator.com' and not specific job postings for 'xAI'.\"\n}\n```"
+    }
+  }
+}

@@ -1,0 +1,1665 @@
+{
+  "companies": {
+    "Entangle Labs": {
+      "role": "Junior AI Engineer",
+      "location": "Remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://freshershunt.in/ibm-careers-associate-system-engineer/",
+        "https://www.ai.engineer/jobs",
+        "https://jobs.cybertecz.in/accenture-careers-2026-hiring-llm-full-stack-engineer-apply-now",
+        "https://builtin.com/articles/companies-hiring-ai-engineers",
+        "https://himalayas.app/companies/entangle-labs/jobs/junior-ai-engineer-2536152426"
+      ]
+    },
+    "Oscar AI": {
+      "role": "Founding ML/AI Engineer",
+      "location": "Washington DC",
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer",
+        "https://wellfound.com/jobs/3075250-software-engineer-machine-learning",
+        "https://wellfound.com/jobs/3151084-lead-ml-engineer",
+        "https://wellfound.com/jobs/3704600-ml-engineer-biological-analysis-simulation",
+        "https://wellfound.com/jobs/3343002-ai-ml-engineer-remote",
+        "https://wellfound.com/jobs/3535233-ai-ml-engineer",
+        "https://wellfound.com/jobs/1538435-senior-machine-learning-engineer-europe",
+        "https://wellfound.com/jobs/1450954-ai-engineer",
+        "https://wellfound.com/jobs/3536275-junior-ml-engineer-dev-rel"
+      ]
+    },
+    "Quora": {
+      "role": "AI Engineer New Grad 2025-2026 - Poe (Remote)",
+      "location": "Remote",
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer",
+        "https://dailyremote.com/remote-machine-learning-jobs",
+        "https://www.remoterocketship.com/us/company/wand-ai/jobs/senior-machine-learning-engineer-united-states-remote/",
+        "https://www.linkedin.com/jobs/view/ai-ml-engineer-remote-at-yo-it-consulting-4391252217",
+        "https://jobgether.com/offer/69b57f2924d79271ee076d10-ai-engineer-new-grad-2025-2026---poe-remote",
+        "https://web3.career/machine-learning+remote-jobs",
+        "https://www.indeed.com/q-Machine-Learning-Intern-l-Remote-jobs.html",
+        "https://jobs.apple.com/en-us/details/200651818-0321/ai-machine-learning-engineer?team=SFTWR",
+        "https://www.remoterocketship.com/company/mnr-technologies-global-pvt-ltd/jobs/ai-ml-engineer-india-remote/",
+        "https://jobs.generalcatalyst.com/companies/canva/jobs/72500290-senior-machine-learning-engineer-content-enrichment",
+        "https://www.linkedin.com/jobs/view/ai-engineer-remote-at-vikara-ai-4390716588"
+      ]
+    },
+    "Fieldguide": {
+      "role": "AI Engineer",
+      "location": "San Francisco",
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer",
+        "https://wellfound.com/jobs/2877434-machine-learning-infrastructure-engineer",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training",
+        "https://wellfound.com/jobs/3249015-staff-research-engineer",
+        "https://wellfound.com/jobs/4025851-frontend-software-engineer",
+        "https://wellfound.com/jobs/3382543-artificial-intelligence-engineer-conversational-ai-m-a-advisory-platform",
+        "https://wellfound.com/company/characterai",
+        "https://wellfound.com/jobs/3292772-business-development-representative-bdr-agentic-ai",
+        "https://wellfound.com/jobs/3545231-product-designer"
+      ]
+    },
+    "Axle Mobility": {
+      "role": "Applied AI Engineer",
+      "location": "Los Angeles",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer"
+      ]
+    },
+    "PermitFlow": {
+      "role": "Applied AI Engineer",
+      "location": "New York City",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer"
+      ]
+    },
+    "Sekai": {
+      "role": "Machine Learning Engineer (AI + Recommendation Engine)",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer"
+      ]
+    },
+    "Gyrus.AI": {
+      "role": "AI/ML Engineer",
+      "location": "Bengaluru",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer"
+      ]
+    },
+    "Stochastic": {
+      "role": "AI Engineer",
+      "location": "New York City",
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3390385-ai-product-engineer",
+        "https://wellfound.com/jobs/3747484-ai-engineer-new-grad-2025-2026-poe-remote",
+        "https://wellfound.com/jobs/3416266-ai-engineer",
+        "https://wellfound.com/jobs/3075250-software-engineer-machine-learning",
+        "https://wellfound.com/jobs/3151084-lead-ml-engineer",
+        "https://wellfound.com/jobs/3704600-ml-engineer-biological-analysis-simulation",
+        "https://wellfound.com/jobs/3343002-ai-ml-engineer-remote",
+        "https://wellfound.com/jobs/3535233-ai-ml-engineer",
+        "https://wellfound.com/jobs/1538435-senior-machine-learning-engineer-europe",
+        "https://wellfound.com/jobs/1450954-ai-engineer",
+        "https://wellfound.com/jobs/3536275-junior-ml-engineer-dev-rel"
+      ]
+    },
+    "Fern": {
+      "role": "AI Engineer",
+      "location": "NYC",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.ycombinator.com/jobs/location/india",
+        "https://www.ycombinator.com/jobs/role/operations/new-york",
+        "https://www.ycombinator.com/jobs/location/philadelphia",
+        "https://www.ycombinator.com/jobs/role/product-manager/new-york",
+        "https://www.ycombinator.com/jobs/role/finance/san-francisco-bay-area"
+      ]
+    },
+    "Reprompt": {
+      "role": "AI Engineer",
+      "location": "world class Location Data",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.ycombinator.com/jobs/location/india",
+        "https://www.ycombinator.com/jobs/role/operations/new-york",
+        "https://www.ycombinator.com/jobs/location/philadelphia",
+        "https://www.ycombinator.com/jobs/role/product-manager/new-york",
+        "https://www.ycombinator.com/jobs/role/finance/san-francisco-bay-area"
+      ]
+    },
+    "FurtherAI": {
+      "role": null,
+      "location": "world class Location Data",
+      "loops_seen": 3,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.ycombinator.com/jobs/location/india",
+        "https://www.ycombinator.com/jobs/role/operations/new-york",
+        "https://www.ycombinator.com/jobs/location/philadelphia",
+        "https://www.ycombinator.com/jobs/role/product-manager/new-york",
+        "https://www.ycombinator.com/jobs/role/finance/san-francisco-bay-area",
+        "https://news.ycombinator.com/jobs?next=42891909",
+        "https://news.ycombinator.com/jobs?next=42744820",
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42681794"
+      ]
+    },
+    "Corning": {
+      "role": "AI/ML Engineer",
+      "location": "Gurgaon, India",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/posts/angela-wang_machine-learning-engineer-platform-life-activity-7221620503063461888-M9Rw",
+        "https://news.ycombinator.com/item?id=43243024",
+        "https://hn.matthewblode.com/item/37739028",
+        "https://www.iitjobs.com/job/ml-engineer-bengaluru-ka-india-ml-engineer-174228",
+        "https://corningjobs.corning.com/job/Gurgaon-AIML-Engineer-HR-122002/1376451800/"
+      ]
+    },
+    "Rupayya": {
+      "role": "AI/ML Engineer",
+      "location": "Bhagalpur, India",
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/posts/angela-wang_machine-learning-engineer-platform-life-activity-7221620503063461888-M9Rw",
+        "https://news.ycombinator.com/item?id=43243024",
+        "https://hn.matthewblode.com/item/37739028",
+        "https://www.iitjobs.com/job/ml-engineer-bengaluru-ka-india-ml-engineer-174228",
+        "https://corningjobs.corning.com/job/Gurgaon-AIML-Engineer-HR-122002/1376451800/",
+        "https://www.linkedin.com/posts/analytics-india-magazine_openai-bengaluru-ai-activity-7440065325695483904-xKMk",
+        "https://wellfound.com/jobs/4002525-ai-ml-engineer",
+        "https://jaabz.com/jobs/187430-software-engineer-aiml",
+        "https://github.com/speedyapply/2026-AI-College-Jobs",
+        "https://www.scaler.com/blog/top-machine-learning-jobs/",
+        "https://www.facebook.com/OfficialDigitalIndia/posts/negd-is-hiringwe-are-looking-for-a-senior-manager-mlops-and-senior-aiml-engineer/1385116976989266/",
+        "https://www.linkedin.com/jobs/view/ai-engineer-–-data-engineering-experimentation-mid-senior-level-at-jobright-ai-4391213021",
+        "https://www.bittalent.xyz/jobs",
+        "https://www.linkedin.com/posts/chitharanjan-reddy-padigapati-a1a437228_aijobs-aicareer-techjobs-activity-7436091387097460736-t_HP",
+        "https://www.kore1.com/ai-ml-talent-map-2026/"
+      ]
+    },
+    "OpenAI": {
+      "role": "AI Deployment Engineer",
+      "location": "Bengaluru",
+      "loops_seen": 5,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/posts/analytics-india-magazine_openai-bengaluru-ai-activity-7440065325695483904-xKMk",
+        "https://wellfound.com/jobs/4002525-ai-ml-engineer",
+        "https://jaabz.com/jobs/187430-software-engineer-aiml",
+        "https://github.com/speedyapply/2026-AI-College-Jobs",
+        "https://www.scaler.com/blog/top-machine-learning-jobs/",
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=42589431",
+        "https://news.ycombinator.com/jobs?next=43315994",
+        "https://news.ycombinator.com/jobs?next=43123033",
+        "https://news.ycombinator.com/jobs?next=42920292",
+        "https://news.ycombinator.com/jobs?next=42681794",
+        "https://www.lockheedmartinjobs.com/job/highlands-ranch/ai-ml-research-engineer-level-2-5/694/93225007376",
+        "https://www.forbes.com/sites/rachelwells/2026/03/22/openai-is-now-hiring-500000-jobs-no-resume-required/",
+        "https://jobs.norrsken.org/companies/instadeep/jobs/71333566-research-engineer-in-reinforcement-learning",
+        "https://www.nasa.gov/careers/",
+        "https://www.indeed.com/hire/c/info/job-boards",
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning",
+        "https://jaabz.com/jobs/189461-research-engineer-frontier-red-team-autonomy?visa=1",
+        "https://www.ihirechemists.com/jobs/view/515129581",
+        "https://www.facebook.com/groups/618522605009799/posts/3039084852953550/",
+        "https://jaabz.com/jobs/189398-embedded-software-engineer",
+        "https://jobsbyculture.com/companies/openai",
+        "https://app.welcometothejungle.com/jobs/j69fS5VG/company",
+        "https://dailyremote.com/remote-software-development-jobs?page=1138",
+        "https://techguide.org/careers/artificial-intelligence-engineer/",
+        "https://www.linkedin.com/posts/aaronradina_execution-governance-what-were-open-sourcing-activity-7434498453851791362-MnLD",
+        "https://theaibreak.substack.com/p/the-white-house-wants-congress-to",
+        "https://www.linkedin.com/posts/dawn-intelligence_womeninai-womenshistorymonth-feifeili-activity-7437845512852140032-Je5E",
+        "https://www.linkedin.com/posts/quentin-mur-2aa214216_as-generative-ai-transforms-music-creation-activity-7437870345472180225-8f_i",
+        "https://www.linkedin.com/posts/birahim-mbow-848367b5_in-2015-in-toulouse-a-professor-taught-activity-7433934632196239360-hxvA",
+        "https://www.linkedin.com/jobs/view/staff-ai-research-scientist-applied-ai-google-cloud-at-google-4390741498",
+        "https://jobs.utsouthwestern.edu/job/23168872/postdoctoral-researcher-data-science-and-ai-core-for-population-research-xie-lab-dallas-tx/",
+        "https://www.mpg.de/jobboard"
+      ]
+    },
+    "BitTalent": {
+      "role": null,
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/posts/analytics-india-magazine_openai-bengaluru-ai-activity-7440065325695483904-xKMk",
+        "https://wellfound.com/jobs/4002525-ai-ml-engineer",
+        "https://jaabz.com/jobs/187430-software-engineer-aiml",
+        "https://github.com/speedyapply/2026-AI-College-Jobs",
+        "https://www.scaler.com/blog/top-machine-learning-jobs/"
+      ]
+    },
+    "L2 Labs": {
+      "role": "AI Engineer",
+      "location": "New York City",
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3075250-software-engineer-machine-learning",
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3151084-lead-ml-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3704600-ml-engineer-biological-analysis-simulation",
+        "https://wellfound.com/jobs/2877434-machine-learning-infrastructure-engineer",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training",
+        "https://wellfound.com/jobs/3416266-ai-engineer",
+        "https://wellfound.com/jobs/3249015-staff-research-engineer",
+        "https://wellfound.com/jobs/4025851-frontend-software-engineer",
+        "https://wellfound.com/jobs/3382543-artificial-intelligence-engineer-conversational-ai-m-a-advisory-platform",
+        "https://wellfound.com/company/characterai",
+        "https://wellfound.com/jobs/3292772-business-development-representative-bdr-agentic-ai",
+        "https://wellfound.com/jobs/3545231-product-designer"
+      ]
+    },
+    "vidIQ": {
+      "role": "AI/ML Engineer (Remote)",
+      "location": "California, Texas",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3075250-software-engineer-machine-learning",
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3151084-lead-ml-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3704600-ml-engineer-biological-analysis-simulation"
+      ]
+    },
+    "Hexo": {
+      "role": "AI/ML Engineer",
+      "location": "San Francisco, Bangalore Urban",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3075250-software-engineer-machine-learning",
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3151084-lead-ml-engineer",
+        "https://wellfound.com/jobs/3625649-founding-ml-ai-engineer",
+        "https://wellfound.com/jobs/3704600-ml-engineer-biological-analysis-simulation"
+      ]
+    },
+    "Keeling Labs": {
+      "role": "ML Engineer for Applied ML in the Grid",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/jobs?next=43442360",
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42744820",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=43352405"
+      ]
+    },
+    "Zep AI": {
+      "role": "null",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/jobs?next=43442360",
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42744820",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=43352405"
+      ]
+    },
+    "Remofirst": {
+      "role": "Remote AI/ML Engineer",
+      "location": "remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE",
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562",
+        "https://dynamitejobs.com/company/gather/remote-job/founding-ml-engineer-ai"
+      ]
+    },
+    "smartbrain.io": {
+      "role": "AI/MLEngineer",
+      "location": "remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE",
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562",
+        "https://dynamitejobs.com/company/gather/remote-job/founding-ml-engineer-ai"
+      ]
+    },
+    "Ubiminds": {
+      "role": "ML/AI Engineer",
+      "location": "remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE",
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562",
+        "https://dynamitejobs.com/company/gather/remote-job/founding-ml-engineer-ai"
+      ]
+    },
+    "FIT:MATCH.ai": {
+      "role": "Remote Machine Learning Engineer",
+      "location": "New York, NY",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE",
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562",
+        "https://dynamitejobs.com/company/gather/remote-job/founding-ml-engineer-ai"
+      ]
+    },
+    "Gather": {
+      "role": "Founding MLEngineer-AI",
+      "location": "remote",
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE",
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562",
+        "https://dynamitejobs.com/company/gather/remote-job/founding-ml-engineer-ai",
+        "https://www.remocate.app/jobs/ml-engineer-4",
+        "https://remoteok.com/remote-jobs/remote-ai-ml-engineer-bamboohr-919809",
+        "https://www.ycombinator.com/companies/gather-2/jobs/a45XtHa-founding-ml-engineer-ai",
+        "https://www.remoterocketship.com/company/latentview/jobs/ai-ml-engineer-united-states-remote",
+        "https://www.secondtalent.com/hire-developers/ai-automation-engineer/"
+      ]
+    },
+    "Alber Blanc": {
+      "role": "MLEngineer",
+      "location": "remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE",
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562",
+        "https://dynamitejobs.com/company/gather/remote-job/founding-ml-engineer-ai"
+      ]
+    },
+    "Bamboohr": {
+      "role": "Remote AI/MLEngineer",
+      "location": "Draper, Utah, United States",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE",
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562",
+        "https://dynamitejobs.com/company/gather/remote-job/founding-ml-engineer-ai"
+      ]
+    },
+    "LatentView Analytics": {
+      "role": "AI/MLEngineer",
+      "location": "United States, remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://remoteyeah.com/jobs/remote-ai-ml-engineer-remofirst",
+        "https://smartbrain.io/jobs/project/ml-engineer/N9prLaE",
+        "https://himalayas.app/companies/ubiminds/jobs/ml-ai-engineer-442",
+        "https://www.linkedin.com/jobs/view/remote-machine-learning-engineer-remote-at-fit-match-ai-4367422562",
+        "https://dynamitejobs.com/company/gather/remote-job/founding-ml-engineer-ai"
+      ]
+    },
+    "Netflix": {
+      "role": "Machine Learning Engineer",
+      "location": "gaming space",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/4379674218",
+        "https://builtin.com/articles/companies-hiring-machine-learning-engineers",
+        "https://www.roberthalf.com/us/en/jobs/all/machine-learning-engineer",
+        "https://explore.jobs.netflix.net/careers?query=Machine+Learning+Engineer&pi",
+        "https://djinni.co/jobs/812035-ml-engineer/"
+      ]
+    },
+    "Spotify": {
+      "role": "Machine Learning Engineer",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/posts/angela-wang_machine-learning-engineer-platform-life-activity-7221620503063461888-M9Rw",
+        "https://news.ycombinator.com/item?id=45093192",
+        "https://hnhiring.com/may-2019",
+        "https://hn.matthewblode.com/item/37739028",
+        "https://www.jobleads.com/in/job/machine-learning-engineer-ii-genai-hiring-at-uber-fresher-jobs-2025--bengaluru--e9489730bb4dad1316b43a306c519d64c"
+      ]
+    },
+    "GenAI": {
+      "role": "Machine Learning Engineer II",
+      "location": "Bengaluru",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/posts/angela-wang_machine-learning-engineer-platform-life-activity-7221620503063461888-M9Rw",
+        "https://news.ycombinator.com/item?id=45093192",
+        "https://hnhiring.com/may-2019",
+        "https://hn.matthewblode.com/item/37739028",
+        "https://www.jobleads.com/in/job/machine-learning-engineer-ii-genai-hiring-at-uber-fresher-jobs-2025--bengaluru--e9489730bb4dad1316b43a306c519d64c"
+      ]
+    },
+    "Deep Genomics": {
+      "role": "Senior Machine Learning Engineer",
+      "location": "Cambridge, MA / Toronto / Remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.aistartupjobs.com/p/ai-startup-jobs-week-beginning-october-21-2024",
+        "https://www.aistartupjobs.com/p/ai-startup-jobs-week-ending-september-14-2024",
+        "https://www.thehomebase.ai/job-categories/machine-learning-engineer",
+        "https://www.thehomebase.ai/job-categories/ai-training",
+        "https://geeksalad.org/ai-startup-jobs/"
+      ]
+    },
+    "Pace AI": {
+      "role": "MachineLearningEngineer",
+      "location": "San Francisco",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/role/l/machine-learning-engineer/united-states?page=3",
+        "https://wellfound.com/jobs/2866053-machine-learning-gen-ai-engineer",
+        "https://wellfound.com/jobs/3031534-machine-learning-engineer",
+        "https://wellfound.com/jobs/2127538-machine-learning-engineer",
+        "https://wellfound.com/jobs/3071544-machine-learning-engineer"
+      ]
+    },
+    "Storytime": {
+      "role": "MachineLearningEngineer",
+      "location": "San Francisco",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/role/l/machine-learning-engineer/united-states?page=3",
+        "https://wellfound.com/jobs/2866053-machine-learning-gen-ai-engineer",
+        "https://wellfound.com/jobs/3031534-machine-learning-engineer",
+        "https://wellfound.com/jobs/2127538-machine-learning-engineer",
+        "https://wellfound.com/jobs/3071544-machine-learning-engineer"
+      ]
+    },
+    "Refuel AI": {
+      "role": "MachineLearningEngineer",
+      "location": "San Francisco",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/role/l/machine-learning-engineer/united-states?page=3",
+        "https://wellfound.com/jobs/2866053-machine-learning-gen-ai-engineer",
+        "https://wellfound.com/jobs/3031534-machine-learning-engineer",
+        "https://wellfound.com/jobs/2127538-machine-learning-engineer",
+        "https://wellfound.com/jobs/3071544-machine-learning-engineer"
+      ]
+    },
+    "FUTO": {
+      "role": "Machine Learning Researcher or Engineer",
+      "location": "Austin, TX / Remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=47219668",
+        "https://news.ycombinator.com/item?id=47219667",
+        "https://news.ycombinator.com/item?id=45093192",
+        "https://news.ycombinator.com/item?id=44434576",
+        "https://news.ycombinator.com/item?id=46108941"
+      ]
+    },
+    "Wand AI": {
+      "role": "Senior Machine Learning Engineer",
+      "location": "Remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://dailyremote.com/remote-machine-learning-jobs",
+        "https://www.remoterocketship.com/us/company/wand-ai/jobs/senior-machine-learning-engineer-united-states-remote/",
+        "https://www.linkedin.com/jobs/view/ai-ml-engineer-remote-at-yo-it-consulting-4391252217",
+        "https://jobgether.com/offer/69b57f2924d79271ee076d10-ai-engineer-new-grad-2025-2026---poe-remote",
+        "https://web3.career/machine-learning+remote-jobs"
+      ]
+    },
+    "Canva": {
+      "role": "Senior Machine Learning Engineer - Content Enrichment",
+      "location": null,
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://dailyremote.com/remote-machine-learning-jobs",
+        "https://www.remoterocketship.com/us/company/wand-ai/jobs/senior-machine-learning-engineer-united-states-remote/",
+        "https://www.linkedin.com/jobs/view/ai-ml-engineer-remote-at-yo-it-consulting-4391252217",
+        "https://jobgether.com/offer/69b57f2924d79271ee076d10-ai-engineer-new-grad-2025-2026---poe-remote",
+        "https://web3.career/machine-learning+remote-jobs",
+        "https://jobs.apple.com/en-us/details/200649482/research-scientist-ai-evaluation-science",
+        "https://www.diversifying.io/jobs/453554493-research-scientist-ai-agent-contractor-at-huawei",
+        "https://www.jobsearchplace.co.uk/jobs/research-scientist-biology--ai-trainer-3029161562",
+        "https://www.moaijobs.com/job/senior-research-scientist-multimodal-agents-canva-8986",
+        "https://www.moaijobs.com/job/senior-research-scientist-multimodal-agents-canva-4818",
+        "https://www.fecareers.co.uk/employer/penguin-recruitment/4227",
+        "https://www.fecareers.co.uk/job/jNgKmnM5/energy-research-scientist-ai-trainer",
+        "https://datasciencejobs.com/jobs/machine-learning-researcher-belvedere-trading-llc-united-states-2/",
+        "https://www.adzuna.co.uk/jobs/leicester/biology",
+        "https://www.walturn.com/careers/research-scientist-ai-sf"
+      ]
+    },
+    "Bards AI": {
+      "role": "Machine Learning Engineer",
+      "location": "Wroclaw, Poland",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wantapply.com/machine-learning-engineer-recsys-at-infomediji",
+        "https://www.aijobs.com/jobs/401212992-machine-learning-engineer",
+        "https://justjoin.it/job-offer/bards-ai-machine-learning-engineer-wroclaw-ai",
+        "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-venmo-4221533961",
+        "https://startup.jobs/senior-machine-learning-engineer-ai-platform-smartlyio-job-board-7396340"
+      ]
+    },
+    "Smartly.io": {
+      "role": "Senior Machine Learning Engineer (AI Platform)",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wantapply.com/machine-learning-engineer-recsys-at-infomediji",
+        "https://www.aijobs.com/jobs/401212992-machine-learning-engineer",
+        "https://justjoin.it/job-offer/bards-ai-machine-learning-engineer-wroclaw-ai",
+        "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-venmo-4221533961",
+        "https://startup.jobs/senior-machine-learning-engineer-ai-platform-smartlyio-job-board-7396340"
+      ]
+    },
+    "Hugging Face": {
+      "role": "Cloud Machine Learning Engineer",
+      "location": "US/Remote",
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wantapply.com/machine-learning-engineer-recsys-at-infomediji",
+        "https://www.aijobs.com/jobs/401212992-machine-learning-engineer",
+        "https://justjoin.it/job-offer/bards-ai-machine-learning-engineer-wroclaw-ai",
+        "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-venmo-4221533961",
+        "https://startup.jobs/senior-machine-learning-engineer-ai-platform-smartlyio-job-board-7396340",
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=42589431",
+        "https://news.ycombinator.com/jobs?next=43315994",
+        "https://news.ycombinator.com/jobs?next=43123033",
+        "https://news.ycombinator.com/jobs?next=42920292",
+        "https://news.ycombinator.com/jobs?next=42681794"
+      ]
+    },
+    "Wyndlabs": {
+      "role": "Web3 Machine Learning Engineer",
+      "location": "Remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wantapply.com/machine-learning-engineer-recsys-at-infomediji",
+        "https://www.aijobs.com/jobs/401212992-machine-learning-engineer",
+        "https://justjoin.it/job-offer/bards-ai-machine-learning-engineer-wroclaw-ai",
+        "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-venmo-4221533961",
+        "https://startup.jobs/senior-machine-learning-engineer-ai-platform-smartlyio-job-board-7396340"
+      ]
+    },
+    "Stability AI": {
+      "role": "Machine Learning Engineer",
+      "location": null,
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wantapply.com/machine-learning-engineer-recsys-at-infomediji",
+        "https://www.aijobs.com/jobs/401212992-machine-learning-engineer",
+        "https://justjoin.it/job-offer/bards-ai-machine-learning-engineer-wroclaw-ai",
+        "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-venmo-4221533961",
+        "https://startup.jobs/senior-machine-learning-engineer-ai-platform-smartlyio-job-board-7396340",
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=42589431",
+        "https://news.ycombinator.com/jobs?next=43315994",
+        "https://news.ycombinator.com/jobs?next=43123033",
+        "https://news.ycombinator.com/jobs?next=42920292",
+        "https://news.ycombinator.com/jobs?next=42681794"
+      ]
+    },
+    "Connectly": {
+      "role": "Machine Learning(LLM)Engineer",
+      "location": "San Francisco, United States",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://startup.jobs/machine-learningllm-engineer-connectly-3261751",
+        "https://jobs.foundever.com/job/Remote-LLM-Engineer-REMOTE-Any/1304526800/",
+        "https://medium.com/fonzi-ai/how-i-helped-a-nontraditional-engineer-get-hired-at-an-ai-startup-93d276cbf06d",
+        "https://careers.grovevc.com/companies/opmed-ai-2-a45091ec-b972-4741-9486-9580106baf11/jobs/53921611-llm-engineer",
+        "https://www.eu-startups.com/job/senior-llm-engineer-2/"
+      ]
+    },
+    "Foundever": {
+      "role": "LLMEngineer",
+      "location": "Remote, Any Location",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://startup.jobs/machine-learningllm-engineer-connectly-3261751",
+        "https://jobs.foundever.com/job/Remote-LLM-Engineer-REMOTE-Any/1304526800/",
+        "https://medium.com/fonzi-ai/how-i-helped-a-nontraditional-engineer-get-hired-at-an-ai-startup-93d276cbf06d",
+        "https://careers.grovevc.com/companies/opmed-ai-2-a45091ec-b972-4741-9486-9580106baf11/jobs/53921611-llm-engineer",
+        "https://www.eu-startups.com/job/senior-llm-engineer-2/"
+      ]
+    },
+    "Opmed.ai": {
+      "role": "LLMEngineer",
+      "location": "Raanana, Israel",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://startup.jobs/machine-learningllm-engineer-connectly-3261751",
+        "https://jobs.foundever.com/job/Remote-LLM-Engineer-REMOTE-Any/1304526800/",
+        "https://medium.com/fonzi-ai/how-i-helped-a-nontraditional-engineer-get-hired-at-an-ai-startup-93d276cbf06d",
+        "https://careers.grovevc.com/companies/opmed-ai-2-a45091ec-b972-4741-9486-9580106baf11/jobs/53921611-llm-engineer",
+        "https://www.eu-startups.com/job/senior-llm-engineer-2/"
+      ]
+    },
+    "Paradox AI": {
+      "role": "LLMEngineer",
+      "location": "Tel Aviv-Yafo, Tel Aviv with Paradox",
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://startup.jobs/machine-learningllm-engineer-connectly-3261751",
+        "https://jobs.foundever.com/job/Remote-LLM-Engineer-REMOTE-Any/1304526800/",
+        "https://medium.com/fonzi-ai/how-i-helped-a-nontraditional-engineer-get-hired-at-an-ai-startup-93d276cbf06d",
+        "https://careers.grovevc.com/companies/opmed-ai-2-a45091ec-b972-4741-9486-9580106baf11/jobs/53921611-llm-engineer",
+        "https://www.eu-startups.com/job/senior-llm-engineer-2/",
+        "https://tooploox.teamtailor.com/jobs/4087943-nlp-llm-engineer",
+        "https://ai-search.io/job-board/siemens-llm-engineer-agentic-ai-solutions-20250410",
+        "https://careers.paradox.ai/llm-engineer/job/29044229?location=emea",
+        "https://www.myjobmag.com/job/applied-ai-llm-engineer-digital-health-solutions-resolve-to-save-lives",
+        "https://careers.astratech.ae/jobs/6873008-senior-ai-engineer-llm-engineer",
+        "https://remotive.com/remote-jobs/software-dev/llm-engineer-1986234",
+        "https://euremotejobs.com/job/llm-engineer/",
+        "https://dev-korea.com/jobs/dimando-digital-llm-engineer-rag-applications",
+        "https://zerotaxjobs.com/companies/ai71/jobs/llm-engineer-cabtnjhd"
+      ]
+    },
+    "Briink": {
+      "role": "AI/LLMEngineer",
+      "location": "Berlin, BERLIN",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://startup.jobs/machine-learningllm-engineer-connectly-3261751",
+        "https://jobs.foundever.com/job/Remote-LLM-Engineer-REMOTE-Any/1304526800/",
+        "https://medium.com/fonzi-ai/how-i-helped-a-nontraditional-engineer-get-hired-at-an-ai-startup-93d276cbf06d",
+        "https://careers.grovevc.com/companies/opmed-ai-2-a45091ec-b972-4741-9486-9580106baf11/jobs/53921611-llm-engineer",
+        "https://www.eu-startups.com/job/senior-llm-engineer-2/"
+      ]
+    },
+    "Qventus": {
+      "role": "Senior Data Scientist /LLMEngineer",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3081759-senior-data-scientist-llm-engineer",
+        "https://wellfound.com/role/r/ai-engineer?page=26",
+        "https://wellfound.com/jobs/3010839-gen-ai-llm-engineer",
+        "https://wellfound.com/location/uruguay",
+        "https://wellfound.com/jobs/3035020-staff-machine-learning-engineer-tech-lead"
+      ]
+    },
+    "Dukaan": {
+      "role": "Gen AI &LLMEngineer",
+      "location": "Bangalore Urban",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3081759-senior-data-scientist-llm-engineer",
+        "https://wellfound.com/role/r/ai-engineer?page=26",
+        "https://wellfound.com/jobs/3010839-gen-ai-llm-engineer",
+        "https://wellfound.com/location/uruguay",
+        "https://wellfound.com/jobs/3035020-staff-machine-learning-engineer-tech-lead"
+      ]
+    },
+    "Conviva": {
+      "role": "Senior LLM Engineer",
+      "location": "Foster City",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3081759-senior-data-scientist-llm-engineer",
+        "https://wellfound.com/role/r/ai-engineer?page=26",
+        "https://wellfound.com/jobs/3010839-gen-ai-llm-engineer",
+        "https://wellfound.com/location/uruguay",
+        "https://wellfound.com/jobs/3035020-staff-machine-learning-engineer-tech-lead"
+      ]
+    },
+    "ChipStack": {
+      "role": "Founding Machine Learning Engineer",
+      "location": "San Francisco",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3081759-senior-data-scientist-llm-engineer",
+        "https://wellfound.com/role/r/ai-engineer?page=26",
+        "https://wellfound.com/jobs/3010839-gen-ai-llm-engineer",
+        "https://wellfound.com/location/uruguay",
+        "https://wellfound.com/jobs/3035020-staff-machine-learning-engineer-tech-lead"
+      ]
+    },
+    "Anthropic": {
+      "role": null,
+      "location": null,
+      "loops_seen": 5,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=42589431",
+        "https://news.ycombinator.com/jobs?next=43315994",
+        "https://news.ycombinator.com/jobs?next=43123033",
+        "https://jaabz.com/jobs/189461-research-engineer-frontier-red-team-autonomy?visa=1",
+        "https://jobsbyculture.com/companies/openai",
+        "https://app.welcometothejungle.com/jobs/j69fS5VG/company",
+        "https://dailyremote.com/remote-software-development-jobs?page=1138",
+        "https://techguide.org/careers/artificial-intelligence-engineer/",
+        "https://www.linkedin.com/posts/aaronradina_execution-governance-what-were-open-sourcing-activity-7434498453851791362-MnLD",
+        "https://theaibreak.substack.com/p/the-white-house-wants-congress-to",
+        "https://www.linkedin.com/posts/dawn-intelligence_womeninai-womenshistorymonth-feifeili-activity-7437845512852140032-Je5E",
+        "https://www.linkedin.com/posts/quentin-mur-2aa214216_as-generative-ai-transforms-music-creation-activity-7437870345472180225-8f_i",
+        "https://www.linkedin.com/posts/birahim-mbow-848367b5_in-2015-in-toulouse-a-professor-taught-activity-7433934632196239360-hxvA",
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-interactome-at-genbio-ai-4183973110",
+        "https://latamcent.com/hire/research-scientist-ai-ml/",
+        "https://startup.jobs/research-scientist-ai-for-sustainability-deepmind-5653778",
+        "https://www.recruit.net/job/research-scientist-ai-interactome-jobs/CB060C55869696F7",
+        "https://blockchain.news/ainews/anthropic-expands-ai-research-scientist-and-engineer-hiring-in-san-francisco-and-london-business-opportunities-for-ai-talent",
+        "https://swooped.co/job-postings/sr-lead-ai-research-scientist-ai-foundations-lisbon-upwork-8446c",
+        "https://www.aijobs.com/jobs/130390419-research-scientist-ai-interactome",
+        "https://visasponsor.jobs/api/jobs/190d8d65541b436e86558c35c0793510/Research-Scientist-(AI-and-Scientific-System-Infrastructure)",
+        "https://www.tealhq.com/job/research-scientist-ai-models-science-intern-2025_636d8d5f-7081-4852-b938-6825bd27523b",
+        "https://thinkteks.com/hiring-founding-engineers-for-startups/",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818",
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist",
+        "https://openquant.co/job/ai-research-scientist-jump-trading/2448",
+        "https://simplify.jobs/p/4492398c-4da8-4b93-b8c7-742cf15d3970/AI-Research-Scientist",
+        "https://www.indeed.com/viewjob?jk=0bf48df7f240733e",
+        "https://meetfrank.com/jobs/tetonai/ai-research-scientist",
+        "https://newgrad.in/apply-now/ai-research-scientist-hiring-at-aryaxai-fresher-jobs-2025/",
+        "https://www.linkedin.com/posts/stealthaistartup_hiring-activity-7409207632156061696-LFqa",
+        "https://startup.jobs/ai-research-intern-tanium-7550558",
+        "https://news.ycombinator.com/item?id=43243024",
+        "https://swooped.co/job-postings/research-scientist-test-time-compute-remote-naptha-ai-27920",
+        "https://www.theladders.com/job/ai-research-scientist-language-generative-ai-themeta-menlo-park-ca_75153443",
+        "https://simplify.jobs/p/7b08afd4-351c-41c0-972b-56b1c5b1be7b/AI-Research-Scientist",
+        "https://ai-search.io/job-board/accenture-advanced-ai-research-scientist-assoc-director-hiring-immediately-20250513"
+      ]
+    },
+    "Mistral AI": {
+      "role": null,
+      "location": null,
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=42589431",
+        "https://news.ycombinator.com/jobs?next=43315994",
+        "https://news.ycombinator.com/jobs?next=43123033",
+        "https://www.thehomebase.ai/job-categories/research-scientist",
+        "https://www.thehomebase.ai/ai-jobs/job-category/ai-solutions-architect",
+        "https://www.thirstysprout.com/post/hire-remote-ai-developers",
+        "https://www.remote.io/remote-software-development-jobs/ai-research-scientist-42794",
+        "https://geeksalad.org/ai-remote-jobs/",
+        "https://geeksalad.org/ai-research-scientist-jobs/",
+        "https://aijobbingscout.com/jobs/foundation-ai-research-scientist-e2528c86",
+        "https://rubii.com/outsource-ai-research-scientist",
+        "https://www.builtinnyc.com/job/ai-research-scientist-sr-associate/6786436",
+        "https://www.forbes.com/sites/rachelwells/2024/06/25/top-5-high-paying-remote-ai-jobs-in-2024-from-research/"
+      ]
+    },
+    "Cohere": {
+      "role": null,
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=42589431",
+        "https://news.ycombinator.com/jobs?next=43315994",
+        "https://news.ycombinator.com/jobs?next=43123033"
+      ]
+    },
+    "Scale AI": {
+      "role": null,
+      "location": null,
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=42589431",
+        "https://news.ycombinator.com/jobs?next=43315994",
+        "https://news.ycombinator.com/jobs?next=43123033",
+        "https://jobs.nvidia.com/careers/job/893392500299?ncid=ref-inpa-",
+        "https://www.facebook.com/amityuni/posts/ai-is-projected-to-generate-20-million-jobs-in-india-by-2030-and-most-people-sti/1342106814618957/",
+        "https://www.mathjobs.org/jobs?joblist-0-0------",
+        "https://www.ziprecruiter.com/Jobs/Phd-Researcher-Salary",
+        "https://www.linkedin.com/posts/andrewdwhite_there-is-a-lot-of-discussion-lately-on-if-activity-7437544065266704385-wuFm",
+        "https://www.apply-wizz.com/job-board",
+        "https://www.choppingblock.ai/companies/scale-ai",
+        "https://www.facebook.com/ducatEducation/posts/think-ai-is-just-one-career-path-think-again-ai-is-creating-multiple-career-oppo/1311459827699212/",
+        "https://careers.dexcom.com/careers/job/30552960?src=LinkedIn",
+        "https://www.facebook.com/groups/arduinorobot/posts/885930404312083/"
+      ]
+    },
+    "Together AI": {
+      "role": null,
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=42589431",
+        "https://news.ycombinator.com/jobs?next=43315994",
+        "https://news.ycombinator.com/jobs?next=43123033"
+      ]
+    },
+    "Perplexity": {
+      "role": null,
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=42589431",
+        "https://news.ycombinator.com/jobs?next=43315994",
+        "https://news.ycombinator.com/jobs?next=43123033"
+      ]
+    },
+    "Character.ai": {
+      "role": null,
+      "location": null,
+      "loops_seen": 3,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=42589431",
+        "https://news.ycombinator.com/jobs?next=43315994",
+        "https://news.ycombinator.com/jobs?next=43123033",
+        "https://wellfound.com/jobs/2877434-machine-learning-infrastructure-engineer",
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training",
+        "https://wellfound.com/jobs/3416266-ai-engineer",
+        "https://wellfound.com/jobs/3249015-staff-research-engineer",
+        "https://wellfound.com/jobs/4025851-frontend-software-engineer",
+        "https://wellfound.com/jobs/3382543-artificial-intelligence-engineer-conversational-ai-m-a-advisory-platform",
+        "https://wellfound.com/company/characterai",
+        "https://wellfound.com/jobs/3292772-business-development-representative-bdr-agentic-ai",
+        "https://wellfound.com/jobs/3545231-product-designer"
+      ]
+    },
+    "Inflection AI": {
+      "role": null,
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=42589431",
+        "https://news.ycombinator.com/jobs?next=43315994",
+        "https://news.ycombinator.com/jobs?next=43123033"
+      ]
+    },
+    "Runway": {
+      "role": null,
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=42589431",
+        "https://news.ycombinator.com/jobs?next=43315994",
+        "https://news.ycombinator.com/jobs?next=43123033"
+      ]
+    },
+    "Adept": {
+      "role": null,
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=42589431",
+        "https://news.ycombinator.com/jobs?next=43315994",
+        "https://news.ycombinator.com/jobs?next=43123033"
+      ]
+    },
+    "xAI": {
+      "role": null,
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/jobs?next=43043441",
+        "https://news.ycombinator.com/jobs?next=42863949",
+        "https://news.ycombinator.com/jobs?next=42589431",
+        "https://news.ycombinator.com/jobs?next=43315994",
+        "https://news.ycombinator.com/jobs?next=43123033"
+      ]
+    },
+    "Avenio AI": {
+      "role": "AI/LLM Engineer (Equity-Only)",
+      "location": "United States",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/ai-llm-engineer-equity-only-at-avenio-ai-4390983304",
+        "https://www.remoterocketship.com/company/justadd-ai/jobs/chatbot-llm-engineer-worldwide-remote/",
+        "https://jaabz.com/jobs/188586-llm-engineer",
+        "https://www.upwork.com/freelance-jobs/apply/LLM-Engineer_~022036830285163669987/",
+        "https://www.suffescom.com/remote-developers/hire-llm-engineers"
+      ]
+    },
+    "JUST ADD AI GmbH": {
+      "role": "Chatbot LLM Engineer",
+      "location": "Remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/ai-llm-engineer-equity-only-at-avenio-ai-4390983304",
+        "https://www.remoterocketship.com/company/justadd-ai/jobs/chatbot-llm-engineer-worldwide-remote/",
+        "https://jaabz.com/jobs/188586-llm-engineer",
+        "https://www.upwork.com/freelance-jobs/apply/LLM-Engineer_~022036830285163669987/",
+        "https://www.suffescom.com/remote-developers/hire-llm-engineers"
+      ]
+    },
+    "Tooploox": {
+      "role": "NLP&LLMEngineer",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://tooploox.teamtailor.com/jobs/4087943-nlp-llm-engineer",
+        "https://ai-search.io/job-board/siemens-llm-engineer-agentic-ai-solutions-20250410",
+        "https://careers.paradox.ai/llm-engineer/job/29044229?location=emea",
+        "https://www.myjobmag.com/job/applied-ai-llm-engineer-digital-health-solutions-resolve-to-save-lives",
+        "https://careers.astratech.ae/jobs/6873008-senior-ai-engineer-llm-engineer"
+      ]
+    },
+    "Astra Tech": {
+      "role": "SeniorAIEngineer (LLMEngineer)",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://tooploox.teamtailor.com/jobs/4087943-nlp-llm-engineer",
+        "https://ai-search.io/job-board/siemens-llm-engineer-agentic-ai-solutions-20250410",
+        "https://careers.paradox.ai/llm-engineer/job/29044229?location=emea",
+        "https://www.myjobmag.com/job/applied-ai-llm-engineer-digital-health-solutions-resolve-to-save-lives",
+        "https://careers.astratech.ae/jobs/6873008-senior-ai-engineer-llm-engineer"
+      ]
+    },
+    "Thaloz": {
+      "role": "LLMEngineer",
+      "location": "remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://tooploox.teamtailor.com/jobs/4087943-nlp-llm-engineer",
+        "https://ai-search.io/job-board/siemens-llm-engineer-agentic-ai-solutions-20250410",
+        "https://careers.paradox.ai/llm-engineer/job/29044229?location=emea",
+        "https://www.myjobmag.com/job/applied-ai-llm-engineer-digital-health-solutions-resolve-to-save-lives",
+        "https://careers.astratech.ae/jobs/6873008-senior-ai-engineer-llm-engineer"
+      ]
+    },
+    "Dimando Digital": {
+      "role": "LLMEngineer– RAG Applications",
+      "location": "Seoul",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://tooploox.teamtailor.com/jobs/4087943-nlp-llm-engineer",
+        "https://ai-search.io/job-board/siemens-llm-engineer-agentic-ai-solutions-20250410",
+        "https://careers.paradox.ai/llm-engineer/job/29044229?location=emea",
+        "https://www.myjobmag.com/job/applied-ai-llm-engineer-digital-health-solutions-resolve-to-save-lives",
+        "https://careers.astratech.ae/jobs/6873008-senior-ai-engineer-llm-engineer"
+      ]
+    },
+    "AI71": {
+      "role": "LLMEngineer",
+      "location": "Abu Dhabi",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://tooploox.teamtailor.com/jobs/4087943-nlp-llm-engineer",
+        "https://ai-search.io/job-board/siemens-llm-engineer-agentic-ai-solutions-20250410",
+        "https://careers.paradox.ai/llm-engineer/job/29044229?location=emea",
+        "https://www.myjobmag.com/job/applied-ai-llm-engineer-digital-health-solutions-resolve-to-save-lives",
+        "https://careers.astratech.ae/jobs/6873008-senior-ai-engineer-llm-engineer"
+      ]
+    },
+    "InstaDeep": {
+      "role": "Research Engineer in Reinforcement Learning",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.lockheedmartinjobs.com/job/highlands-ranch/ai-ml-research-engineer-level-2-5/694/93225007376",
+        "https://www.forbes.com/sites/rachelwells/2026/03/22/openai-is-now-hiring-500000-jobs-no-resume-required/",
+        "https://jobs.norrsken.org/companies/instadeep/jobs/71333566-research-engineer-in-reinforcement-learning",
+        "https://www.nasa.gov/careers/",
+        "https://www.indeed.com/hire/c/info/job-boards"
+      ]
+    },
+    "Edison Scientific": {
+      "role": null,
+      "location": "San Francisco, Remote",
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/2877434-machine-learning-infrastructure-engineer",
+        "https://wellfound.com/jobs/3610780-ai-engineer",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training",
+        "https://wellfound.com/jobs/3416266-ai-engineer",
+        "https://wellfound.com/jobs/3249015-staff-research-engineer",
+        "https://wellfound.com/jobs/3235820-research-scientist",
+        "https://wellfound.com/jobs/3349873-applied-machine-learning-scientist",
+        "https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research",
+        "https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist",
+        "https://wellfound.com/hiring-data/r/data-scientist-1/l/austin",
+        "https://wellfound.com/jobs/3132644-research-scientist-new-grad",
+        "https://wellfound.com/company/lendbuzz/jobs",
+        "https://wellfound.com/jobs/4025851-frontend-software-engineer",
+        "https://wellfound.com/company/unlearn-ai"
+      ]
+    },
+    "GE Aerospace Research": {
+      "role": "Lead Engineer - Machine Learning",
+      "location": "Bengaluru, Karnātaka, India",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning",
+        "https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038",
+        "https://careers.deloitte.ca/job/Toronto,-ON-AI-Research-Engineer-ON-M5C-3G7/1319229600/",
+        "https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644",
+        "https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933"
+      ]
+    },
+    "BeBee": {
+      "role": "Research Associate, Health Data Science [LKCMedicine]",
+      "location": "Singapore",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning",
+        "https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038",
+        "https://careers.deloitte.ca/job/Toronto,-ON-AI-Research-Engineer-ON-M5C-3G7/1319229600/",
+        "https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644",
+        "https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933"
+      ]
+    },
+    "MoaiJobs": {
+      "role": "AI Research Engineer - Computer Vision",
+      "location": "Helsinki",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning",
+        "https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038",
+        "https://careers.deloitte.ca/job/Toronto,-ON-AI-Research-Engineer-ON-M5C-3G7/1319229600/",
+        "https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644",
+        "https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933"
+      ]
+    },
+    "DeepMind": {
+      "role": "Research Engineer, CBRN",
+      "location": null,
+      "loops_seen": 3,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning",
+        "https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038",
+        "https://careers.deloitte.ca/job/Toronto,-ON-AI-Research-Engineer-ON-M5C-3G7/1319229600/",
+        "https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644",
+        "https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933",
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-machine-learning-at-novateur-research-solutions-4385603661",
+        "https://www.tokyodev.com/companies/ai-robot-association/jobs/research-scientist-robotics",
+        "https://jobs.biospace.com/job/3034119/research-scientist-ai-ml-foundational-models/",
+        "https://mlscientist.com/",
+        "https://www.ai-startups.pro/top/science/",
+        "https://interviewkickstart.com/blogs/articles/ai-research-scientist-salary-top-companies",
+        "https://remoteok.com/remote-jobs/remote-research-scientist-ai-for-sustainability-deepmind-831670",
+        "https://hirify.me/jobs/364737-research-scientist-ai",
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-interactome-at-genbio-ai-4183973110",
+        "https://thinkteks.com/ai-research-scientist/",
+        "https://latamcent.com/hire/research-scientist-ai-ml/",
+        "https://startup.jobs/research-scientist-ai-for-sustainability-deepmind-5653778",
+        "https://www.recruit.net/job/research-scientist-ai-interactome-jobs/CB060C55869696F7",
+        "https://blockchain.news/ainews/anthropic-expands-ai-research-scientist-and-engineer-hiring-in-san-francisco-and-london-business-opportunities-for-ai-talent",
+        "https://swooped.co/job-postings/sr-lead-ai-research-scientist-ai-foundations-lisbon-upwork-8446c",
+        "https://www.aijobs.com/jobs/130390419-research-scientist-ai-interactome",
+        "https://visasponsor.jobs/api/jobs/190d8d65541b436e86558c35c0793510/Research-Scientist-(AI-and-Scientific-System-Infrastructure)",
+        "https://www.tealhq.com/job/research-scientist-ai-models-science-intern-2025_636d8d5f-7081-4852-b938-6825bd27523b",
+        "https://thinkteks.com/hiring-founding-engineers-for-startups/"
+      ]
+    },
+    "Applied Intuition": {
+      "role": "AI Infrastructure Engineer - Autonomy",
+      "location": null,
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning",
+        "https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038",
+        "https://careers.deloitte.ca/job/Toronto,-ON-AI-Research-Engineer-ON-M5C-3G7/1319229600/",
+        "https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644",
+        "https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933",
+        "https://wellfound.com/jobs/3235820-research-scientist",
+        "https://wellfound.com/jobs/3349873-applied-machine-learning-scientist",
+        "https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research",
+        "https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training",
+        "https://wellfound.com/hiring-data/r/data-scientist-1/l/austin",
+        "https://wellfound.com/jobs/3132644-research-scientist-new-grad",
+        "https://wellfound.com/company/lendbuzz/jobs",
+        "https://wellfound.com/jobs/4025851-frontend-software-engineer",
+        "https://wellfound.com/company/unlearn-ai"
+      ]
+    },
+    "Cimulate": {
+      "role": "AI Research Engineer",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning",
+        "https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038",
+        "https://careers.deloitte.ca/job/Toronto,-ON-AI-Research-Engineer-ON-M5C-3G7/1319229600/",
+        "https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644",
+        "https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933"
+      ]
+    },
+    "Poly": {
+      "role": "AI Research Engineer",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5031313EXTERNALENGLOBAL/Lead-Engineer-Machine-Learning",
+        "https://bebee.com/sg/jobs/research-associate-health-data-science-lkcmedicine-nanyang-technological-university-singapore-singap--fj-2078708038",
+        "https://careers.deloitte.ca/job/Toronto,-ON-AI-Research-Engineer-ON-M5C-3G7/1319229600/",
+        "https://www.moaijobs.com/job/ai-research-engineer-computer-vision-helsing-2644",
+        "https://www.moaijobs.com/job/research-engineer-language-generative-ai-meta-2933"
+      ]
+    },
+    "NVIDIA": {
+      "role": "Research Scientist, Fundamental Generative AI",
+      "location": "US, CA, Santa Clara",
+      "loops_seen": 3,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://jobs.nvidia.com/careers/job/893393154096?ncid=ref-inpa-",
+        "https://jobs.nvidia.com/careers/job/893393263745?ncid=ref-inpa-",
+        "https://www.linkedin.com/jobs/view/research-associate-i-heart-institute-ibrahim-lab-at-lensa-4392049045",
+        "https://jobs.nvidia.com/careers/job/893393731927?ncid=ref-inpa-",
+        "https://www.ihirebiotechnology.com/jobs/view/514196502",
+        "https://careers.dexcom.com/careers/job/30552960?src=LinkedIn",
+        "https://jobs.nvidia.com/careers/job/893392500299?ncid=ref-inpa-",
+        "https://www.biotecnika.com/category/biotech-jobs/phd-bioinformatics-biotech-jobs/",
+        "https://www.facebook.com/groups/546260249994555/posts/1609186260368610/",
+        "https://scholaridea.com/toronto-university-in-canada-invites-applications-for-vacant-109-research-and-academic-positions/"
+      ]
+    },
+    "Novateur Research Solutions": {
+      "role": "Research Scientist - AI",
+      "location": "Northern Virginia",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-machine-learning-at-novateur-research-solutions-4385603661",
+        "https://www.tokyodev.com/companies/ai-robot-association/jobs/research-scientist-robotics",
+        "https://jobs.biospace.com/job/3034119/research-scientist-ai-ml-foundational-models/",
+        "https://mlscientist.com/",
+        "https://www.ai-startups.pro/top/science/"
+      ]
+    },
+    "AIRobot Association": {
+      "role": "Research Scientist (Robotics)",
+      "location": "Tokyo, Japan",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-machine-learning-at-novateur-research-solutions-4385603661",
+        "https://www.tokyodev.com/companies/ai-robot-association/jobs/research-scientist-robotics",
+        "https://jobs.biospace.com/job/3034119/research-scientist-ai-ml-foundational-models/",
+        "https://mlscientist.com/",
+        "https://www.ai-startups.pro/top/science/"
+      ]
+    },
+    "Takeda": {
+      "role": "Research Scientist AI/ML Foundational Models",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-machine-learning-at-novateur-research-solutions-4385603661",
+        "https://www.tokyodev.com/companies/ai-robot-association/jobs/research-scientist-robotics",
+        "https://jobs.biospace.com/job/3034119/research-scientist-ai-ml-foundational-models/",
+        "https://mlscientist.com/",
+        "https://www.ai-startups.pro/top/science/"
+      ]
+    },
+    "GenBioAI": {
+      "role": "Research Scientist (AI)",
+      "location": "Palo Alto, CA",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-machine-learning-at-novateur-research-solutions-4385603661",
+        "https://www.tokyodev.com/companies/ai-robot-association/jobs/research-scientist-robotics",
+        "https://jobs.biospace.com/job/3034119/research-scientist-ai-ml-foundational-models/",
+        "https://mlscientist.com/",
+        "https://www.ai-startups.pro/top/science/"
+      ]
+    },
+    "GenBio AI": {
+      "role": "Research Scientist (AI)",
+      "location": "Palo Alto, CA",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/research-scientist-ai-interactome-at-genbio-ai-4183973110",
+        "https://latamcent.com/hire/research-scientist-ai-ml/",
+        "https://startup.jobs/research-scientist-ai-for-sustainability-deepmind-5653778",
+        "https://www.recruit.net/job/research-scientist-ai-interactome-jobs/CB060C55869696F7",
+        "https://blockchain.news/ainews/anthropic-expands-ai-research-scientist-and-engineer-hiring-in-san-francisco-and-london-business-opportunities-for-ai-talent"
+      ]
+    },
+    "Huawei": {
+      "role": "Research Scientist - AI Agent (Contractor)",
+      "location": "Huawei",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://jobs.apple.com/en-us/details/200649482/research-scientist-ai-evaluation-science",
+        "https://www.diversifying.io/jobs/453554493-research-scientist-ai-agent-contractor-at-huawei",
+        "https://www.jobsearchplace.co.uk/jobs/research-scientist-biology--ai-trainer-3029161562",
+        "https://www.moaijobs.com/job/senior-research-scientist-multimodal-agents-canva-8986",
+        "https://www.moaijobs.com/job/senior-research-scientist-multimodal-agents-canva-4818"
+      ]
+    },
+    "Lockheed Martin": {
+      "role": "AI/ML Research Engineer (Level 2 - 5)",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/staff-ai-research-scientist-applied-ai-google-cloud-at-google-4390741498",
+        "https://www.forbes.com/sites/rachelwells/2026/03/22/openai-is-now-hiring-500000-jobs-no-resume-required/",
+        "https://jobs.utsouthwestern.edu/job/23168872/postdoctoral-researcher-data-science-and-ai-core-for-population-research-xie-lab-dallas-tx/",
+        "https://www.nasa.gov/careers/",
+        "https://www.lockheedmartinjobs.com/job/highlands-ranch/ai-ml-research-engineer-level-2-5/694/93225007376"
+      ]
+    },
+    "Perplexity AI": {
+      "role": "AI Research Scientist",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818",
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://blockchain.news/ainews/anthropic-expands-ai-research-scientist-and-engineer-hiring-in-san-francisco-and-london-business-opportunities-for-ai-talent",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist"
+      ]
+    },
+    "Alexsei": {
+      "role": "Principal AI Research Scientist",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818",
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://blockchain.news/ainews/anthropic-expands-ai-research-scientist-and-engineer-hiring-in-san-francisco-and-london-business-opportunities-for-ai-talent",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist"
+      ]
+    },
+    "CFDX": {
+      "role": "AI Research Scientist",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818",
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://blockchain.news/ainews/anthropic-expands-ai-research-scientist-and-engineer-hiring-in-san-francisco-and-london-business-opportunities-for-ai-talent",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist"
+      ]
+    },
+    "Gatik AI": {
+      "role": "AI Research Scientist",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818",
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://blockchain.news/ainews/anthropic-expands-ai-research-scientist-and-engineer-hiring-in-san-francisco-and-london-business-opportunities-for-ai-talent",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist"
+      ]
+    },
+    "Tavus": {
+      "role": "AI Research Scientist",
+      "location": "New York, NY",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818",
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://blockchain.news/ainews/anthropic-expands-ai-research-scientist-and-engineer-hiring-in-san-francisco-and-london-business-opportunities-for-ai-talent",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist"
+      ]
+    },
+    "Teton.ai": {
+      "role": "AI Research Scientist",
+      "location": "Hybrid Remote",
+      "loops_seen": 2,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818",
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://blockchain.news/ainews/anthropic-expands-ai-research-scientist-and-engineer-hiring-in-san-francisco-and-london-business-opportunities-for-ai-talent",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist",
+        "https://swooped.co/remote-job/research",
+        "https://www.facebook.com/groups/vietassist/posts/890140500749314/",
+        "https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547",
+        "https://www.wayup.com/i-Research-j-Research-Scientist-Intern-2025-Whiterabbit-ai-21005502683006/",
+        "https://www.moaijobs.com/job/ai-research-scientist-machine-learning-for-behavioral-ai-meta-9084",
+        "https://climatebase.org/job/48665684/ai-research-scientist",
+        "https://simplify.jobs/p/7b08afd4-351c-41c0-972b-56b1c5b1be7b/AI-Research-Scientist",
+        "https://app.welcometothejungle.com/jobs/1und4xWN",
+        "https://meetfrank.com/jobs/tetonai/ai-research-scientist"
+      ]
+    },
+    "AryaX AI": {
+      "role": "AI Research Scientist Hiring",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-language-mrs-ai-at-meta-4286301818",
+        "https://app.welcometothejungle.com/jobs/gNM5IUT4",
+        "https://jobs.entrepreneurs.utoronto.ca/companies/alexsei/jobs/41798151-principal-ai-research-scientist",
+        "https://blockchain.news/ainews/anthropic-expands-ai-research-scientist-and-engineer-hiring-in-san-francisco-and-london-business-opportunities-for-ai-talent",
+        "https://careers.antler.co/companies/cfdx-2/jobs/53965636-ai-research-scientist"
+      ]
+    },
+    "Ataraxis AI": {
+      "role": "Research Scientist",
+      "location": "New York",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3235820-research-scientist",
+        "https://wellfound.com/jobs/3349873-applied-machine-learning-scientist",
+        "https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research",
+        "https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training"
+      ]
+    },
+    "Unlearn.AI": {
+      "role": "Applied Machine Learning Scientist",
+      "location": "San Francisco",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3235820-research-scientist",
+        "https://wellfound.com/jobs/3349873-applied-machine-learning-scientist",
+        "https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research",
+        "https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training"
+      ]
+    },
+    "Kitware": {
+      "role": "Technical Leader of Scientific AI Research",
+      "location": "New York",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3235820-research-scientist",
+        "https://wellfound.com/jobs/3349873-applied-machine-learning-scientist",
+        "https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research",
+        "https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training"
+      ]
+    },
+    "C3 AI": {
+      "role": "Data Scientist/Senior Data Scientist",
+      "location": "New York City",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3235820-research-scientist",
+        "https://wellfound.com/jobs/3349873-applied-machine-learning-scientist",
+        "https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research",
+        "https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training"
+      ]
+    },
+    "Lendbuzz": {
+      "role": "AI Research Scientist (LLMs)",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://wellfound.com/jobs/3235820-research-scientist",
+        "https://wellfound.com/jobs/3349873-applied-machine-learning-scientist",
+        "https://wellfound.com/jobs/3299361-technical-leader-of-scientific-ai-research",
+        "https://wellfound.com/jobs/3385667-data-scientist-senior-data-scientist",
+        "https://wellfound.com/jobs/3002596-member-of-technical-staff-research-engineer-pre-training"
+      ]
+    },
+    "Elicit": {
+      "role": "AI research assistant",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=45093192",
+        "https://news.ycombinator.com/item?id=43243024",
+        "https://www.bing.com/aclick?ld=e86cBq0PbokRKU6cpYNVKQWjVUCUzGSTBRpMYQBa4kjlLlbyTKC0CiPBSG0eB3zLEeVJFZFPrdG3ArQH854cjMCUXjlErJ293zC4e0bJuI04wEa7avI6f8n8RWDXuZ4YQBN2bYoWyGBCi-h_WhSwUygkMU-4LWmM4LqwbxrOO0TBPDe1vKYFFh2PsRhmSh-2x7rsJgTg&u=aHR0cHMlM2ElMmYlMmZ3d3cudmVyam9icy5jb20lMmZzZWFyY2glM2ZxJTNkam9iJTI2Y291bnRyeSUzZHVzJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fY2FtcGFpZ24lM2Q1MjM5NzA3NDAlMjZ1dG1fbWVkaXVtJTNkbyUyNnV0bV9jb250ZW50JTNkJTI2dXRtX3Rlcm0lM2R3aG8lMjUyMGlzJTI1MjBoaXJpbmclMjUyMEFJJTI1MjByZXNlYXJjaCUyNTIwc2NpZW50aXN0JTI1MjAyMDI1JTI2dHN0JTNkJTI2Y2xpY2tpZCUzZCUyNmFpZCUzZCU3YmFjY291bnRpZCU3ZCUyNmNpZCUzZDUyMzk3MDc0MCUyNmFnaWQlM2QxMzI5MzEyMzI0OTE2NTU5JTI2YWRpZCUzZCUyNmt3aWQlM2QlN2JrZXl3b3JkaWQlN2QlMjZub3JlbCUzZDElMjZtYyUzZDAuMjElMjZyYyUzZDMlMjZwbCUzZDElMjZlc19wbCUzZDAlMjZyZF9qYiUzZDElMjZiZ28lM2QxJTI2cGxqbyUzZDElMjZtc2Nsa2lkJTNkYmVkOTE4NTQ2YTNlMTE1MjBhZjE3MTlkY2I3YzU0MTY&rlid=bed918546a3e11520af1719dcb7c5416",
+        "https://news.ycombinator.com/item?id=44757794",
+        "https://news.ycombinator.com/item?id=47219668"
+      ]
+    },
+    "The Homebase AI": {
+      "role": "AI Research Scientist",
+      "location": null,
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.thehomebase.ai/job-categories/research-scientist",
+        "https://www.thehomebase.ai/ai-jobs/job-category/ai-solutions-architect",
+        "https://www.thirstysprout.com/post/hire-remote-ai-developers",
+        "https://www.remote.io/remote-software-development-jobs/ai-research-scientist-42794",
+        "https://geeksalad.org/ai-remote-jobs/"
+      ]
+    },
+    "Naptha AI": {
+      "role": "Research Scientist (Test Time Compute)",
+      "location": "Remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://www.linkedin.com/posts/stealthaistartup_hiring-activity-7409207632156061696-LFqa",
+        "https://startup.jobs/ai-research-intern-tanium-7550558",
+        "https://news.ycombinator.com/item?id=43243024",
+        "https://newgrad.in/apply-now/ai-research-scientist-hiring-at-aryaxai-fresher-jobs-2025/",
+        "https://blockchain.news/ainews/anthropic-expands-ai-research-scientist-and-engineer-hiring-in-san-francisco-and-london-business-opportunities-for-ai-talent"
+      ]
+    },
+    "Hum.ai": {
+      "role": "AI Research Scientist",
+      "location": "Remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://swooped.co/remote-job/research",
+        "https://www.facebook.com/groups/vietassist/posts/890140500749314/",
+        "https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547",
+        "https://www.wayup.com/i-Research-j-Research-Scientist-Intern-2025-Whiterabbit-ai-21005502683006/"
+      ]
+    },
+    "Easy Healthcare Corporation": {
+      "role": "AI Research Scientist",
+      "location": "Remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://swooped.co/remote-job/research",
+        "https://www.facebook.com/groups/vietassist/posts/890140500749314/",
+        "https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547",
+        "https://www.wayup.com/i-Research-j-Research-Scientist-Intern-2025-Whiterabbit-ai-21005502683006/"
+      ]
+    },
+    "Whiterabbit.ai": {
+      "role": "Research Scientist Intern",
+      "location": "Remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://swooped.co/remote-job/research",
+        "https://www.facebook.com/groups/vietassist/posts/890140500749314/",
+        "https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547",
+        "https://www.wayup.com/i-Research-j-Research-Scientist-Intern-2025-Whiterabbit-ai-21005502683006/"
+      ]
+    },
+    "Climatebase": {
+      "role": "AI Research Scientist",
+      "location": "Hybrid, Remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://swooped.co/remote-job/research",
+        "https://www.facebook.com/groups/vietassist/posts/890140500749314/",
+        "https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547",
+        "https://www.wayup.com/i-Research-j-Research-Scientist-Intern-2025-Whiterabbit-ai-21005502683006/"
+      ]
+    },
+    "Docugami": {
+      "role": "AI Research Scientist",
+      "location": "Remote",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://swooped.co/remote-job/research",
+        "https://www.facebook.com/groups/vietassist/posts/890140500749314/",
+        "https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547",
+        "https://www.wayup.com/i-Research-j-Research-Scientist-Intern-2025-Whiterabbit-ai-21005502683006/"
+      ]
+    },
+    "Workato": {
+      "role": "Senior AI Research Scientist",
+      "location": "Welcome to the Jungle",
+      "loops_seen": 1,
+      "discovered": "2026-03-29",
+      "source_urls": [
+        "https://swooped.co/remote-job/research",
+        "https://www.facebook.com/groups/vietassist/posts/890140500749314/",
+        "https://jobs.ashbyhq.com/hum-ai/83af5870-3415-46fd-b861-6c297514f6c8",
+        "https://www.linkedin.com/jobs/view/ai-research-scientist-at-easy-healthcare-corporation-easy@home-premom-4317955547",
+        "https://www.wayup.com/i-Research-j-Research-Scientist-Intern-2025-Whiterabbit-ai-21005502683006/"
+      ]
+    }
+  },
+  "last_updated": "2026-03-29T22:04:33.024471"
+}

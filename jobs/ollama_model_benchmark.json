@@ -1,0 +1,35 @@
+{
+  "models": {
+    "qwen2.5-coder:7b": {
+      "median_latency_short_ms": 2950.0,
+      "median_latency_long_ms": 4396.9,
+      "p95_latency_ms": 7944.9,
+      "http_success_rate": 1.0,
+      "quality_short_avg": 0.0,
+      "quality_long_avg": 0.0,
+      "quality_combined": 0.0,
+      "recommended_timeout_sec": 45
+    },
+    "qwen3.5:cloud": {
+      "median_latency_short_ms": 385.7,
+      "median_latency_long_ms": 369.6,
+      "p95_latency_ms": 392.4,
+      "http_success_rate": 0.0,
+      "quality_short_avg": 0.0,
+      "quality_long_avg": 0.0,
+      "quality_combined": 0.0,
+      "recommended_timeout_sec": 45
+    },
+    "qwen3.5:9b": {
+      "median_latency_short_ms": 82209.3,
+      "median_latency_long_ms": 91105.9,
+      "p95_latency_ms": 100153.8,
+      "http_success_rate": 1.0,
+      "quality_short_avg": 0.0,
+      "quality_long_avg": 0.0,
+      "quality_combined": 0.0,
+      "recommended_timeout_sec": 270
+    }
+  },
+  "generated_at": "2026-03-30T05:56:18.076797Z"
+}

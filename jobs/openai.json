@@ -1,0 +1,151 @@
+{
+  "company": "OpenAI",
+  "last_updated": "2026-03-30T01:38:28.756511",
+  "funding_and_news": {
+    "error": "Ollama timeout"
+  },
+  "interview_process": {
+    "error": "Ollama timeout"
+  },
+  "recruiter_contacts": {
+    "error": "Ollama timeout"
+  },
+  "past_hires": {
+    "error": "Ollama timeout"
+  },
+  "company_product": {
+    "error": "Ollama timeout"
+  },
+  "visa_and_location": {
+    "error": "Ollama timeout"
+  },
+  "_visited_urls": [
+    "https://openai.com/news",
+    "https://openai.com/careers",
+    "https://www.crunchbase.com/organization/openai",
+    "https://www.naukri.com/code360/guided-paths/chatgpt",
+    "https://www.naukri.com/chore-jobs-careers-124867709",
+    "https://www.naukri.com/code360/events/top-5-genai-projects-to-crack-25-lpa-roles-in-2026-12",
+    "https://www.naukri.com/blog/ai-tools-for-content-creation/",
+    "https://www.naukri.com/code360/problem-lists/trilogy-interview-questions",
+    "https://www.naukri.com/code360/problem-lists/hcl-interview-questions",
+    "https://www.naukri.com/walk-in-drive-trade-finance-testing-jobs-in-chennai",
+    "https://www.naukri.com/blog/what-is-chatgpt-pros-and-impact-on-the-indian-job-market/",
+    "https://www.linkedin.com/in/omer-ai",
+    "https://www.linkedin.com/in/tarun-gogineni-488551b4",
+    "https://www.linkedin.com/news/story/openai-closes-40b-funding-round-6685169/",
+    "https://us.cnn.com/2025/04/01/business/openai-funding-round/index.html",
+    "https://www.axios.com/2025/04/01/openai-funding-chatgpt-images-momentum",
+    "https://www.bloomberg.com/news/articles/2025-03-31/openai-finalizes-40-billion-funding-at-300-billion-valuation",
+    "https://tracxn.com/d/companies/openai/__kElhSG7uVGeFk1i71Co9-nwFtmtyMVT7f-YHMn4TFBg/funding-and-investors",
+    "https://www.euronews.com/business/2025/04/01/openai-secures-300bn-valuation-in-funding-round-led-by-softbank",
+    "https://www.techrepublic.com/article/news-openai-funding/",
+    "https://www.ainvest.com/news/openai-secures-8-3-billion-oversubscribed-funding-2508/",
+    "https://medium.com/@Jason__Li/why-openais-40-billion-round-makes-every-other-ai-startup-worthless-8587119054b9",
+    "https://www.aol.com/biggest-startups-raised-record-amount-110000069.html",
+    "https://www.interviewquery.com/interview-guides/openai-data-engineer",
+    "https://www.aol.com/articles/openai-engineer-outlines-her-one-050630772.html",
+    "https://www.tiktok.com/discover/openai-swe-intern-interview",
+    "https://www.linkedin.com/posts/juliavillagra_ive-been-at-openai-for-a-year-now-one-of-activity-7289801461096488960-Vulf",
+    "https://www.brendangregg.com/blog/2026-02-07/why-i-joined-openai.html",
+    "https://www.lockedinai.com/blog/llm-ai-engineer-interview-questions-silicon-valley",
+    "https://www.entrepreneur.com/business-news/former-openai-engineer-details-what-its-like-to-work-there/494711",
+    "https://medium.com/@curiouser.ai/observing-openais-outrageous-announcements-2da001667b75",
+    "https://jobright.ai/blog/openai-technical-interview-questions-2025-and-how-to-answer/",
+    "https://jobright.ai/blog/openai-technical-interview-questions-2026-and-how-to-answer/",
+    "https://www.linkedin.com/posts/analytics-india-magazine_openai-bengaluru-ai-activity-7440065325695483904-xKMk",
+    "https://www.linkedin.com/jobs/view/software-engineer-cooperative-ai-at-openai-4351591147",
+    "https://www.linkedin.com/posts/angela-hood-thisway_openai-is-hiring-3500-people-this-year-activity-7441838703699857408-KQ2L",
+    "https://www.linkedin.com/posts/bytekreativ_ai-openai-hiring-activity-7442238849357086720-clre",
+    "https://www.linkedin.com/posts/donnamorris2_fourwardthinking-ai-leadership-activity-7437529231317954561-qj6z",
+    "https://www.linkedin.com/posts/tech-lens-now_techlensnow-openai-generativeai-activity-7441128991962406912-1Ast",
+    "https://www.linkedin.com/posts/dibyendushannigrahi_openai-hiring-softwareengineer-activity-7442908161617031168-XJZN",
+    "https://www.interviewquery.com/p/why-ai-engineering-jobs-are-exploding-2025",
+    "https://www.upwork.com/hire/openai-embeddings-specialists/",
+    "https://allthingstalent.org/tag/openai/",
+    "https://geekynews.org/blog/0565/inside-openai-what-it-s-really-like-to-work-at-the-world-s-most-watched-ai-company",
+    "https://ethanbholland.com/2025/08/22/openai-ai-news-week-ending-08-22-2025/",
+    "https://futureweek.com/openais-consulting-arm-is-ai-implementation-more-important-than-ai-tools/",
+    "https://www.glassdoor.com/Salary/OpenAI-Software-Engineer-Salaries-E2210885_D_KO7,24.htm",
+    "https://www.youreverydayai.com/will-openai-run-away-in-the-llm-race-in-2025/",
+    "https://community.openai.com/t/openais-dec-17th-2023-prompt-engineering-guide/562526",
+    "http://www.xors.com/news.php",
+    "http://www.xorsoftware.co.uk/news.php",
+    "https://www.linkedin.com/posts/rohan-p_ive-joined-openai-to-research-model-architecture-activity-7259278027585433600-GVtz",
+    "https://www.linkedin.com/posts/ayman-farhat-7baa9a11_super-excited-to-announce-that-ive-recently-activity-7369081966769381377-e4ZU",
+    "https://syntheticengineers.com/tag/openai/",
+    "https://davidlozzi.com/tag/engineering/",
+    "https://mjtsai.com/blog/2025/05/27/openai-codex/",
+    "https://thehelpfultipper.com/tag/openai/",
+    "https://qazinform.com/news/former-engineer-reveals-how-openai-operates-1aaa47",
+    "https://basic-tutorials.com/news/rumor-mill-openai-is-probably-working-on-its-own-search-engine/",
+    "https://www.guardianowldigital.com/2024/08/09/what-to-know-about-recent-and-upcoming-projects-from-openai/",
+    "https://promptengineering.org/tag/openai/",
+    "https://en.wikipedia.org/wiki/OpenAI",
+    "https://digiday.com/media-buying/openai-is-b-building-the-ad-tech-stack-its-currently-borrowing/"
+  ],
+  "_blocked_urls": [
+    "https://openai.com/news",
+    "https://www.crunchbase.com/organization/openai",
+    "https://www.axios.com/2025/04/01/openai-funding-chatgpt-images-momentum",
+    "https://www.bloomberg.com/news/articles/2025-03-31/openai-finalizes-40-billion-funding-at-300-billion-valuation",
+    "https://medium.com/@Jason__Li/why-openais-40-billion-round-makes-every-other-ai-startup-worthless-8587119054b9",
+    "https://medium.com/@curiouser.ai/observing-openais-outrageous-announcements-2da001667b75",
+    "https://www.upwork.com/hire/openai-embeddings-specialists/",
+    "https://thehelpfultipper.com/tag/openai/"
+  ],
+  "_research_notes": [],
+  "_raw_extractions": {
+    "_raw_9098c611": "{\"error\": \"Ollama timeout\"}"
+  },
+  "_query_stats": {
+    "visa_and_location::\"OpenAI\" AI engineer site:naukri.com": {
+      "runs": 1,
+      "facts": 1
+    },
+    "visa_and_location::\"OpenAI\" AI engineer site:linkedin.com/in": {
+      "runs": 1,
+      "facts": 0
+    },
+    "funding_and_news::\"{company}\" funding round 2025": {
+      "runs": 1,
+      "facts": 1
+    },
+    "funding_and_news::\"{company}\" raised million 2025": {
+      "runs": 1,
+      "facts": 0
+    },
+    "interview_process::\"{company}\" AI engineer interview experience 2024 2025": {
+      "runs": 1,
+      "facts": 1
+    },
+    "interview_process::\"{company}\" ML engineer interview process Glassdoor": {
+      "runs": 1,
+      "facts": 0
+    },
+    "recruiter_contacts::\"{company}\" technical recruiter AI engineer LinkedIn 2025": {
+      "runs": 1,
+      "facts": 1
+    },
+    "recruiter_contacts::\"{company}\" talent acquisition ML hiring": {
+      "runs": 1,
+      "facts": 0
+    },
+    "past_hires::\"{company}\" \"excited to join\" OR \"starting at\" AI engineer 2024 2025": {
+      "runs": 1,
+      "facts": 1
+    },
+    "past_hires::\"{company}\" \"joined\" ML researcher engineer site:linkedin.com": {
+      "runs": 1,
+      "facts": 0
+    },
+    "company_product::\"{company}\" engineering blog 2025": {
+      "runs": 1,
+      "facts": 1
+    },
+    "company_product::\"{company}\" tech stack infrastructure architecture": {
+      "runs": 1,
+      "facts": 0
+    }
+  }
+}
